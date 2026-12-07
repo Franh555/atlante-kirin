@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 02:38
+Aggiornato al: 2026-12-07 02:41
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -45,7 +45,7 @@ btnSync.onclick = () => {
 | **Atlante & Geografia** | `Piani` | 494 | **[[00_Indice_Piani]]** — [[Piano terreno]], [[Kirin]], [[Piani elementali]], [[Feywild]], [[Shadowfell]], [[uramana]] |
 | **Persone & Divinità** | `Persone` | 440 | **[[00_Indice_Persone]]** — [[Divinità]], [[Antichi]], [[Feylords]], PG, PNG e casate |
 | **Cronache & Storia** | `Storia` | 27 | [[1450]], [[2025 CD]], [[2128]], [[24 Gahal del 5128]], [[3980]] |
-| **Diario di Campagna** | `Sessioni` | 31 | [[Sessione 29 - L'ombra sul ritorno]], [[Sessione 28 - L'ombra del drago nero]], [[Sessione 27 - Furto alla tana del drago]] |
+| **Diario di Campagna** | `Sessioni` | 31 | [[Sessione 30 - L'assedio di Ferian e la marcia su Nova]], [[Sessione 29 - L'ombra sul ritorno]], [[Sessione 28 - L'ombra del drago nero]], [[Sessione 27 - Furto alla tana del drago]] |
 | **Arcano & Alchimia** | `Magia` | 54 | [[Antimagia]], [[Cometa di Karathor]], [[Energia magica]], [[La Fossa]], [[La piaga magica]] |
 | **Tomi & Letteratura** | `Libri, letteratura e scrittori` | 19 | **[[00_Genealogia_Alfabeti_Kirin]]**, [[Introduzione al nanico, inizia tutto con con un Gurthadin]], [[Lamb Herbarium]], [[Linkar]], [[Maledizioni di Kirin]] |
 | **Compendio / Regole** | `Compesso` | 6 | Note di sistema, regole casalinghe e riferimenti |

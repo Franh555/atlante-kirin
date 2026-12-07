@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 02:41
+Aggiornato al: 2026-12-07 02:43
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -11338,6 +11338,26 @@ FILE: Sessioni\Sessione 29 - L'ombra sul ritorno.md
 > - **Data Reale:** `= this.data_reale`
 > - **Data In-Game:** `= this.data_ingame` *(Giorni da 32 ore)*
 > - **Percorso:** `[[Torre dell'oracolo]]` $\rightarrow$ `[[Ferian]]` (502 km sulla carrozza aerea guidata da Igor)
+
+--------------------------------------------------------------------------------
+FILE: Sessioni\Sessione 30 - L'assedio di Ferian e la marcia su Nova.md
+--------------------------------------------------------------------------------
+# Sessione 30 - L'assedio di Ferian e la marcia su Nova
+
+> [!infobox] Dettagli Sessione
+> - **Data Reale:** `= this.data_reale`
+> - **Data In-Game:** `= this.data_ingame` *(Giorni da 32 ore)*
+> - **Luogo:** `[[Ferian]]` (`[[Villa di Lady Ciri]]` $\rightarrow$ `[[Taverna del Ciclope Ridente]]`)
+
+## Riassunto degli Eventi Giocati
+1. **L'Esplorazione del Covo di [[Lady Ciri]] (39 Krisa 5129):** Dopo aver richiamato [[Isaac Asmond]] tramite portale alla taverna, il [[Laughing Cyclops]] raggiunge le macerie della [[Villa di Lady Ciri]] a [[Ferian]], davanti alla quale giace l'enorme carcassa del Drago Rosa Antico. Nello studio trovano i resti smembrati di **tre coboldi** e una botola di ferro divelta dall'interno. Scesi nella caverna sotterranea (un geode di cristalli rosa con le trappole già disattivate), scoprono un giaciglio sfatto, un piedistallo evocato con *Conjuration* spaccato in due con i frammenti dell'**urna-filatterio infranta** di Aelian [[Garember]], e il calco di fusione dello misterioso scettro oscuro. [[Indril Frevial]] e [[Morthor Akmir]] decifrano le lettere cifrate tra [[Lady Ciri]] e [[Garion]] (leggendo ad alta voce dettagli compromettenti su [[Kai]], [[Flan]]/Roder e la sorella di [[Galea]]/[[Amren]]) e recuperano il tesoro draconico.
+2. **Consulti, Preparativi e Tensioni in Taverna:** [[Morthor Akmir]] lancia *Gentle Repose* sia sulla carcassa del Drago Rosa in piazza sia sui tre coboldi per impedirne la rianimazione. Alla taverna, [[Indril Frevial]] consegna a [[Isaac Asmond]] un **diamante stellato** (1.000 mo) per i suoi incantesimi; Isaac e gli uomini incappucciati di [[Garion]] confermano che l'evacuazione in superficie è impossibile a causa delle [[Nebbie]] e delle orde dirette verso [[Nova]] e [[Kintron]]. Isolatasi tra le rovine, Indril contatta [[La Curatrice]], apprendendo che il [[Demonomicon]] incatena solo gli *immondi* (non [[Garember]] né lo Scettro) e che restano **8 giorni** (fino al **48 Krisa 5129**) prima del rituale a Nova. In taverna scoppia poi un duro scontro verbale tra [[Laira]] e il gruppo ([[Zagresh]] viene fermato da un uomo di Garion prima di colpirla), mentre **Igor** completa un'armatura media a scaglie di drago.
+3. **L'Arrivo di [[Beriasil]] e lo Scontro con [[Risen Lady Ciri]] (40 Krisa 5129, ore 06:00):** All'alba del 40 Krisa, [[Beriasil]] cala dal cielo a pieni PF sopra la piazza di [[Ferian]], infrange con una magia il *Gentle Repose* di [[Morthor Akmir]] e soffia una nebbia verde nel corpo del Drago Rosa, rianimandolo come non-morto (**[[Risen Lady Ciri]]**) prima di ripartire subito in volo verso [[Nova]] ridendo (neutralizzando anche dall'alto con un *Counterspell* il *Sunburst* di Morthor). Il [[Laughing Cyclops]] affronta [[Risen Lady Ciri]] (immune ai danni psichici e necrotici e armata di un soffio acido-necrotico) e [[Zagresh]] pone fine allo scontro spiccando un balzo e **decapitandola di netto** (**5.000 XP a testa**).
+
+## Tesoro & Ricompense
+* **Esperienza:** 5.000 XP a testa.
+* **Tesoro di [[Lady Ciri]]:** `1.850 mp`, `14.000 mo`, `6.000 ma`, `12 lingotti d'oro`, `5 lingotti di platino`, `25 quarzi rosa`, `10 zaffiri stellati rosa`, `6 rubini`, `15 diamanti piccoli` (100 mo), `8 diamanti puri` (300 mo), `5 diamanti taglio lacrima`, `3 diamanti stellati` (1.000 mo — **1 dato a [[Isaac Asmond]]**), `1 diamante rosa a taglio cuore`.
+* **Oggetti Chiave:** Frammenti dell'urna-filatterio di [[Garember]], lettere cifrate tra [[Lady Ciri]] e [[Garion]], Armatura a Scaglie di Drago (forgiata da Igor).
 
 --------------------------------------------------------------------------------
 FILE: Storia\24 Gahal del 5128.md

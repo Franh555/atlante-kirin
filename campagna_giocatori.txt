@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 19:59
+Aggiornato al: 2026-12-07 20:11
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -10817,6 +10817,82 @@ FILE: Piani\Temp.md
 
 ## Descrizione Cosmologica
 **Temp** è il Piano Elementale dell'Aria nella cosmologia di [[Kirin]], un cielo sconfinato solcato da correnti ascensionali perpetue, isole fluttuanti di nubi solide e tempeste elettriche. È la patria dei [[Djinni]], degli [[Air Elemental]] e degli spiriti delle tempeste; le sue faglie sfiorano le vette più alte della [[Corona di Pitos]] e le rotte aeree intorno a [[Carneval]].
+
+--------------------------------------------------------------------------------
+FILE: Regole\Raccolta_e_Forgiatura_Base.md
+--------------------------------------------------------------------------------
+# ⚒️ Regole Base: Raccolta & Forgiatura su Kirin
+
+Guida essenziale per estrarre materiali dalle creature sconfitte e trasformarli in equipaggiamento o consumabili durante i riposi o nelle città come [[Nova]] e [[Omona]].
+
+---
+
+## 1. Raccolta Componenti (Harvesting)
+Entro **1 ora** dalla morte di una creatura (o in un giacimento minerario/botanico), un personaggio competente può dedicare **10 minuti** a estrarre risorse utili.
+
+| Categoria | Prova Consigliata | CD Base | Cosa si Ottiene |
+| :--- | :--- | :---: | :--- |
+| **Pelli, Scaglie & Corazze** | Sopravvivenza o *Strumenti da Conciatore/Fabbro* | `13` *(+2 per taglia oltre Medium)* | Scaglie, cuoio o placche per rinforzare armi e armature. |
+| **Fluidi, Veleni & Ghiandole** | Natura o *Scorte da Alchimista* | `14` | Fiale di acido, veleno, sangue elementale o reagenti. |
+| **Ossa, Zanne & Artigli** | Medicina o *Strumenti da Intagliatore* | `13` | Materiali per impugnature, punte, focus o talismani. |
+| **Erbe & Minerali Rari** | Natura o Sopravvivenza | `12–15` | Ingredienti per pozioni, unguenti o leghe speciali. |
+
+* **Esito:** Con un successo ottieni **1d4 unità** di materiale grezzo. Se fallisci di **5 o più**, il materiale si rovina; altrimenti ottieni comunque **1 unità** utilizzabile.
+
+---
+
+## 2. Forgiatura & Creazione (Crafting)
+Per creare o potenziare un oggetto servono **competenza negli attrezzi adatti** e una **postazione** (fucina, laboratorio alchemico o kit da campo).
+
+* **Hai già i materiali raccolti?** **Non spendi monete d'oro:** le unità estratte dal mostro o trovate in natura coprono interamente il costo delle materie prime.
+* **Ti mancano i materiali?** Puoi acquistarli in città pagando in oro la **metà (50%) del valore** dell'oggetto.
+* **Tempi di Lavorazione:** Il valore dell'oggetto serve solo a calcolare il tempo richiesto (**1 giorno ogni 50 gp** di valore; dimezzabile con un aiutante competente).
+
+| Tipo di Lavoro | Requisiti | Tempo | Risultato |
+| :--- | :--- | :---: | :--- |
+| **Equipaggiamento Standard** | Attrezzi adatti + ferro/legno/cuoio (o 50% costo in gp) | **1 giorno ogni 50 gp** | Armi, armature base o riparazioni sul campo. |
+| **Rinforzo con Materiali Mostruosi** | Fabbro/Artigiano + **4–8 unità** di materiale raro (0 gp se forgiato in proprio) | **2–5 giorni** | Conferisce proprietà elementali o difensive legate alla creatura. |
+| **Pozioni & Consumabili Base** | *Scorte da Alchimista* o *Kit da Erborista* + **1–2 unità** di erbe/reagenti | **1 giorno** | Pozioni di guarigione base, antitodi, oli o veleni semplici. |
+
+--------------------------------------------------------------------------------
+FILE: Regole\Regole_di_Utilizzo_Base.md
+--------------------------------------------------------------------------------
+# 📖 Regole Base di Utilizzo (Oggetti, Consumabili & Attrezzi)
+
+Guida rapida per i giocatori di [[Kirin]] sull'uso corretto di **pozioni, pergamene, oggetti magici e strumenti** in combattimento e durante l'esplorazione (regolamento 5.5e / 2024).
+
+---
+
+## 1. Pozioni & Consumabili
+* **Bere una Pozione:** Richiede un'**Azione Bonus** (a differenza delle vecchie regole, non costa più l'azione principale).
+* **Somministrare una Pozione a un Alleato:** Richiede un'**Azione** (devi essere entro 1,5 m / 5 ft. da una creatura consenziente o priva di sensi).
+* **Oli, Unguenti e Veleni:** Applicare un olio o un veleno su un'arma o su fino a 3 munizioni richiede un'**Azione Bonus** (salvo diversa indicazione dell'oggetto) e dura 1 minuto o finché non colpisci.
+
+---
+
+## 2. Pergamene Magiche (Spell Scrolls)
+* **Chi può usarle:** Chiunque abbia quell'incantesimo nella **lista della propria classe** può leggerlo e lanciarlo (usando il tempo di lancio normale dell'incantesimo, senza bisogno di componenti materiali).
+* **Incantesimi di Livello Superiore:** Se l'incantesimo sulla pergamena è di un livello più alto rispetto agli slot che puoi normalmente lanciare, devi superare una prova di caratteristica da incantatore con **CD = 10 + livello dell'incantesimo**.
+  * *Successo:* L'incantesimo parte regolarmente e la pergamena si dissolve.
+  * *Fallimento:* L'incantesimo non ha effetto e la pergamena si dissolve comunque.
+* **Non-Incantatori / Altra Lista:** Se l'incantesimo **non** è nella lista della tua classe, la pergamena ti risulta illeggibile.
+
+---
+
+## 3. Oggetti Magici & Sintonia (Attunement)
+* **Limite di Sintonia:** Puoi essere sintonizzato con un massimo di **3 oggetti magici** contemporaneamente (non puoi sintonizzarti con due copie dello stesso oggetto).
+* **Come Sintonizzarsi:** Devi trascorrere un **Riposo Breve** (1 ora) concentrato sull'oggetto mantenendo il contatto fisico. Non può essere lo stesso riposo breve usato per identificarlo.
+* **Rompere la Sintonia:** Richiede un altro **Riposo Breve** concentrandosi sull'oggetto, oppure avviene automaticamente se l'oggetto resta a più di **30 metri (100 ft.)** da te per almeno 24 ore, o se muori.
+* **Identificare un Oggetto Magico:**
+  * *Riposo Breve:* Esaminando l'oggetto per 1 ora durante un Riposo Breve ne scopri proprietà e parole di comando (ma **non** eventuali maledizioni).
+  * *Incantesimo Identificare:* Rivela immediatamente tutte le proprietà (e alcune maledizioni specifiche, se indicato).
+  * *Pozioni:* Assaggiarne una minuscola goccia durante un Riposo Breve basta a capirne l'effetto.
+
+---
+
+## 4. Strumenti & Attrezzi (Tools)
+* **Competenza:** Se sei competente in uno strumento (es. *Arnesi da Scasso*, *Strumenti da Fabbro*, *Scorte da Alchimista*), aggiungi il tuo **Bonus di Competenza** alle prove effettuate con esso.
+* **Sinergia Abilità + Strumento:** Se hai competenza sia nell'abilità richiesta sia nello strumento adatto alla situazione (es. *Indagare* + *Arnesi da Scasso* su un meccanismo trappola, oppure *Arcano* + *Strumenti da Calligrafo* su un glifo), effettui la prova con **Vantaggio**.
 
 --------------------------------------------------------------------------------
 FILE: Sessioni\Sessione 01 - Intrighi a Nova.md

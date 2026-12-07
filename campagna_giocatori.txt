@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 22:22
+Aggiornato al: 2026-12-07 22:24
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -177,18 +177,6 @@ Su [[Kirin]], i nomi dei personaggi riflettono la storia delle stirpi, le migraz
 * **[[Zooriadi]] del [[Mohad]] ([[Rishtar]], [[Xile]], [[Feranirak]]):** Ispirazione **Indo-Sanscrita / Persiana** (*Alì Roshnu, Rajesh, Sandai, Santosh, Sora, Rakshir*).
 * **[[Tiefling]] di [[Baldur]]:** Ispirazione **Latino-Infernale** con cognomi legati alle caste (*Mifex, Seliana, Vespera, Malphas, Cassiel* — `Aton, Baal-Dor, Stigeo`).
 * **Marinai e Pirati ([[Koler]], [[Kola]]):** Cosmopolita / Iberico-Caraibico (*Dimsir, Valyn, Eleonor, Zeldris, Calypso* — `Lance, Gaunt`).
-
---------------------------------------------------------------------------------
-FILE: Fazioni\Maghi Rossi di Shar.md
---------------------------------------------------------------------------------
-# 🔴 Maghi Rossi di Shar (L'Enclave Cremisi)
-
-> [!infobox] Scheda Organizzazione
->
-> *   **Sede Principale:** [[Cime di Shar]], ai margini orientali del [[Deserto di Shahir]]
-> *   **Governo:** Magocrazia (Concilio degli **Otto Zulkir**)
-> *   **Allineamento:** Lawful Evil
-> *   **Simbolo:** Un occhio fiammeggiante inscritto in un ottagono cremisi e oro
 
 --------------------------------------------------------------------------------
 FILE: Libri, letteratura e scrittori\Eley Hokhil\Canini di Passione vol. I.md
@@ -9719,6 +9707,18 @@ FILE: Piani\Piani di mezzo\Mondo\Kirin\Baal-Dor.md
 > - **Piano:** [[Piano terreno]] ([[Kirin]])
 > - **Influenze:** [[Piano infernale]], [[Underdark]] ([[uramana]]), gilde mercantili
 > - **Minacce Principali:** Intrighi politici, traffici di [[arcanio]], corruzione planare
+
+--------------------------------------------------------------------------------
+FILE: Piani\Piani di mezzo\Mondo\Kirin\Maghi Rossi di Shar.md
+--------------------------------------------------------------------------------
+# 🔴 Maghi Rossi di Shar (L'Enclave Cremisi)
+
+> [!infobox] Scheda Organizzazione
+>
+> *   **Sede Principale:** [[Cime di Shar]], ai margini orientali del [[Deserto di Shahir]]
+> *   **Governo:** Magocrazia (Concilio degli **Otto Zulkir**)
+> *   **Allineamento:** Lawful Evil
+> *   **Simbolo:** Un occhio fiammeggiante inscritto in un ottagono cremisi e oro
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Kirin\Quatha.md

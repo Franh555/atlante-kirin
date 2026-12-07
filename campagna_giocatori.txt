@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 01:45
+Aggiornato al: 2026-12-07 02:34
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -3391,15 +3391,6 @@ Quando il [[Laughing Cyclops]] giunse per la prima volta a [[Nova]] (**18 Uton 5
 
 ## 2. Arconte Nevres Kalil Porian & Contessa Vermess Porian (Sessione 24)
 Dopo la caduta di Sir Porian, subentrarono nella dimora restaurata i suoi parenti di casata: l'**Arconte Nevres Kalil Porian** e la **Contessa Vermess Porian**, fedeli servitori di Aelian [[Garember]] e della [[Setta dei consiglieri]]. Il **33 di Krisa del 5129**, durante la seconda infiltrazione del [[Laughing Cyclops]], entrambi vennero eliminati insieme al corpo fisico di Aelian [[Garember]] (a costo dell'esecuzione di [[Ghelea Windweaver]] e [[Yurosel]]), lasciando campo libero alla copertura di [[Indril Frevial]] come **Greta Porian**.
-
---------------------------------------------------------------------------------
-FILE: Persone\NPC\Crolabù.md
---------------------------------------------------------------------------------
-# Clorabù / Crolabù (The Patreon)
-
-Potente conte diavolo (*The Patreon*) residente con la sua villa nell'ottavo livello del [[Piano infernale]] (ex signore del padre cambion di [[Isaac Asmond]] e patrono occulto che nel **5120 C.D.** strinse un patto con la drow [[Indril Frevial]], incaricandola sia di seguire [[Valyn Lance]] e [[Sariel]], sia di indagare su come dei [[demoni]] dell'Abisso riuscissero a comparire sul [[Piano terreno]] — un fenomeno causato in segreto dai rituali di Aelian [[Garember]] e [[Fraz-Urb'luu]]).
-
-Dopo lo scontro tra la [[Compagnia dell'Eclissi]] e [[Vecna]] nello [[Shadowfell]], catturò e torturò [[Sariel]] nella sua corte per strapparle la **[[Chiave della Biblioteca Infinita]]** (capace di riaprire sia il [[dominio]] di [[Hamun]] sia la **[[Grande Biblioteca di Ertan]]**), causandone la trasformazione in [[Tiefling]] e il distacco da [[Hamun]], finché Sariel non fuggi insieme a [[Isaac Asmond]] varcando lo specchio-portale della **[[Scalinata Infinita]]** nel castello. Prima di essere ucciso il **36 di Krisa del 5129** dal [[Laughing Cyclops]], rivelò al gruppo che la [[Grande Biblioteca di Ertan]] era stata bandita e trasportata tra i piani proprio dalla [[Sacra rota]] tanto tempo fa.
 
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Daagash Stoneheart.md

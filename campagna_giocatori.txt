@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 12:11
+Aggiornato al: 2026-12-07 12:42
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -687,11 +687,6 @@ FILE: Magia\I-Con.md
 > - **Creatore:** [[Loran Doran]] ([[Cantieri Doghram]])
 > - **Stato:** **Prototipo Sperimentale** (pochissimi esemplari esistenti al mondo)
 > - **Rarità:** Molto Raro (non in commercio)
-
---------------------------------------------------------------------------------
-FILE: Magia\La Fossa.md
---------------------------------------------------------------------------------
-Prigione di [[Roshir]]
 
 --------------------------------------------------------------------------------
 FILE: Magia\La piaga magica.md
@@ -3043,6 +3038,18 @@ FILE: Persone\Famiglie nobili e famose\Luvia.md
 [[Armond Luvia]]
 
 --------------------------------------------------------------------------------
+FILE: Persone\Famiglie nobili e famose\Neronis.md
+--------------------------------------------------------------------------------
+# Casata Neronis (La Stirpe dei Re Ammazzadraghi)
+
+> [!infobox] Identikit della Casata
+> - **Capostipite su Kirin:** [[Ottavius Neronis]] (Eroe dei [[Kirenay]], `4137 C.D.`)
+> - **Origine Segreta:** Discendenti diretti degli arcanisti **[[Azor-Vex]]** (`ԱՊԿՂ-ՆԵՈ`)
+> - **Sede Storica:** [[Kingthrone]] (*"La Città senza Re"*)
+> - **Ultimo Sovrano:** Re [[Karion il folle]] (~`4729 C.D.`)
+> - **Reliquia Chiave:** La *Spada del Re* (Catalizzatore Planare a [[Nova]])
+
+--------------------------------------------------------------------------------
 FILE: Persone\Famiglie nobili e famose\Porian.md
 --------------------------------------------------------------------------------
 # Casata Porian
@@ -3568,7 +3575,14 @@ Clone perfetto di Re [[Karion il folle]] creato da [[Rimmel Carli]] (*Progetto N
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Karathor.md
 --------------------------------------------------------------------------------
-Leggendario mago umano che salvò il [[primo impero Elfico]] dal tentativo dei draghi di soggiogare elfi, umani e zooriadi creando la pazzia dei draghi con la [[Cometa di Karathor]].
+# Karathor (`ተሀረሀዐሸፐረ` — L'Araldo della Stella Pallida)
+
+> [!infobox] Identikit
+> - **Razza:** `= this.razza`
+> - **Titolo:** Supremo Tessitore di Sigilli degli [[Azor-Vex]]
+> - **Impresa Celebre:** Evocazione/Deviazione della [[Cometa di Karathor]]
+> - **Monumento:** [[Torre di Karathor]] ([[Ligareth]])
+> - **Stato:** `= this.stato`
 
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Karesh.md
@@ -3778,6 +3792,8 @@ FILE: Persone\NPC\Ottavius Neronis.md
 Leggendario paladino umano e leader dei cinque eroi noti come **[[Kirenay]]**, che nel **33 di Krisa del 4137 C.D.** guidarono la rivolta d'indipendenza contro l'egemonia elfica fondando i regni umani del [[Lamb]].
 
 Primo sovrano di [[Scorfca]], diede origine alla dinastia reale dei **Neronis** (a cui appartiene anche l'ultimo re [[Karion il folle]]). Sancì la legge del sangue che lega le 7 casate principesche del [[Noble Congress]] alla corona tramite l'uccisione di un drago, e lasciò la propria leggendaria **Spada del Re** conficcata nella roccia al centro di [[Nova]].
+## Retaggio Segreto degli [[Azor-Vex]]
+Discendente diretto dell'antica casta di arcanisti umani degli **[[Azor-Vex]]** (ԱՊԿՂ-ՆԵՈ) e del lignaggio di [[Karathor]], Ottavius ereditò l'affinità con i Sigilli Planari, riforgiando la *Spada del Re* a [[Nova]] per proteggere [[Scorfca]] dalle incursioni extraplanari e fondando la dinastia reale dei **[[Neronis]]**.
 
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Rajesh.md
@@ -10445,11 +10461,6 @@ FILE: Piani\Piani di mezzo\Mondo\Paesi\Koreg.md
 Piccolo e tranquillo villaggio della nazione orchesca di [[Britta]], luogo natale di [[Turgoth]] Flameheart. Qui abitava la benestante famiglia [[Luvia]] ([[Armond Luvia]] e [[Beatrix]]), e qui Turgoth visse con la moglie Beatrix e i figli [[Olav]] e [[Thedra]] prima della loro misteriosa scomparsa verso [[Baldur]].
 
 --------------------------------------------------------------------------------
-FILE: Piani\Piani di mezzo\Mondo\Paesi\Loggia.md
---------------------------------------------------------------------------------
-Piccolo paesino di contadini situato subito fuori dalle mura di [[Nova]] e sotto la sua giurisdizione. Tempo addietro era feudo dei nobili **[[Porian]]**, prima che questi diventassero una casata vampirica trasferendosi a [[Dimora Porian]] e trasformando Loggia in una riserva silenziosa da cui prelevare sangue e anime per [[Garember]].
-
---------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Paesi\Perian.md
 --------------------------------------------------------------------------------
 Villagio del [[Feranirak]]
@@ -11402,6 +11413,31 @@ Anno remoto registrato nelle tavole astronomiche di [[Tolomeus Agnus]] e nei rot
 ## I Calcoli Astronomici
 * **Il Decimo Passaggio della [[Cometa di Karathor]]:** Poiché la Cometa di Karathor attraversa i cieli di [[Kirin]] ogni **90 anni**, nel **5980 C.D.** si compie il decimo ciclo completo dall'era moderna, in concomitanza con un raro allineamento tra [[Veshai]], [[Etha, luna rossa|Etha]], [[Katha]] e le cinque lune-trono di [[Korosel]].
 * **L'Equilibrio dei Continenti:** Secondo le glosse lasciate dagli studiosi della [[Setta dei ricercatori]], il destino di questa epoca dipende interamente dalle scelte compiute dagli eroi del **5129 C.D.** tra [[Nova]], [[Waganà]] e i varchi planari riaperti dopo la scomparsa dell'[[arcanio]].
+
+--------------------------------------------------------------------------------
+FILE: Storia\Azor-Vex.md
+--------------------------------------------------------------------------------
+# Gli Azor-Vex (`ԱՊԿՂ-ՆԵՈ` — I Tessitori di Sigilli di Azorian)
+
+> [!infobox] Scheda Storica
+> - **Glifi Kirindei:** `ԱՊԿՂ-ՆԵՈ` (*Azor-Vex*)
+> - **Significato:** *"I Tessitori di Sigilli di Azorian"* (tradotto dalla [[Sacra rota]] come *"Gli Eretici del Sigillo"*)
+> - **Epoca:** Pre-[[cataclisma divergente]] ([[primo impero Elfico]] e [[secondo impero elfico]])
+> - **Esponenti Leggendari:** [[Karathor]], [[Ottavius Neronis]]
+> - **Eredi Biologici:** Casata **[[Neronis]]** ([[Karion il folle]], [[Kai]])
+
+## Origini e Ascesa su Prais
+Secondo la dottrina ufficiale della [[Sacra rota]], tutti gli [[Umani]] (*Kirindei* creati da [[Azorian]]) rimasero schiavi degli [[Elfi]] fino alla rivolta dei [[Kirenay]] (`4137 C.D.`). La verità — custodita negli archivi sigillati della [[Grande Biblioteca di Ertan]] — racconta una storia ben diversa.
+
+Un'élite di primi mortali guidata dagli arcanisti **Azor-Vex** rifiutò il giogo degli [[Imperituri]] elfici, rifugiandosi nelle profondità sotterranee tra l'[[uramana]] e le caldere vulcaniche del [[Surtur]]. Consapevoli della brevità della vita umana rispetto all'immortalità elfica, gli Azor-Vex svilupparono una **scienza arcana e planare spietata e rivoluzionaria**, fondendo i caratteri rubati al [[Linkar]] con i [[01_Alfabeto_Primordiale_Draconico|Glifi degli Antichi]]:
+
+1. **I Sigilli Planari (*Vex*):** Appresero come incidere geometrie arcane nella pietra e nei metalli per isolare intere regioni dall'ingerenza delle [[Divinità]] e dei piani esterni (tecnica poi studiata da Aelian [[Garember]] per erigere le mura di [[Nova]]).
+2. **La Dominazione dell'[[arcanio]] e delle Anime:** Furono i primi mortali a comprendere che l'[[Energia magica]] e l'essenza delle anime condividono la stessa natura, sperimentando l'estrazione energetica e i confini tra vita e [[Non-morte]].
+3. **[[Karathor]], il Supremo Tessitore:** Il più grande arcanista degli Azor-Vex fu **[[Karathor]]**, che scrutò il cosmo fino a deviare la **[[Cometa di Karathor]]** (*Karathor-Lith*), salvando i popoli mortali dai [[Draghi]] ma varcando al contempo le soglie proibite della morte e dell'oblio.
+
+## La Cancellazione e il Sangue dei Neronis
+* **L'Epurazione:** Al termine de [[La guerra degli immortali]] e del [[cataclisma divergente]] (`Anno 0`), gli [[Imperituri]] superstiti e il clero nascente della [[Sacra rota]] rasero al suolo le roccaforti degli Azor-Vex, cancellandone il nome dal [[Linkar]] affinché nessun umano osasse più sfidare gli dei.
+* **La Casata [[Neronis]]:** I pochi Azor-Vex sopravvissuti si fusero con i *Kirindei*, tramandando la propria mutazione arcana nel sangue. Da questa stirpe nacque **[[Ottavius Neronis]]**, che ereditò una naturale **immunità alle influenze planari**, la capacità di spezzare i vincoli magici elfici e il dominio sulle reliquie dei suoi antenati — come la **Spada del Re** conficcata a [[Nova]], un catalizzatore planare Azor-Vex riforgiato per proteggere [[Scorfca]] dalle incursioni dell'[[Piano dell'abisso]] e dello [[Shadowfell]].
 
 --------------------------------------------------------------------------------
 FILE: Storia\Calendario e Festività di Kirin.md

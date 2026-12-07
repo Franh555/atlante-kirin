@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 20:13
+Aggiornato al: 2026-12-07 20:18
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -69,6 +69,8 @@ WHERE file.name != "00_Home_Cosmologia_Kirin" AND !contains(file.folder, "99_Tem
 SORT file.mtime DESC
 LIMIT 12
 ```
+
+| **Regole & Forgiatura** | `Regole` | 2 | [[Regole_di_Utilizzo_Base]] — [[Raccolta_e_Forgiatura_Base]] |
 
 --------------------------------------------------------------------------------
 FILE: Compesso\Onomastica e Culture di Kirin.md

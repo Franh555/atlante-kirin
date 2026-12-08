@@ -6271,69 +6271,65 @@ Sovrano del regno elfico di [[Ea]] (una delle due nazioni gemelle che formano il
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Re Borin Tuono-d'Inverno.md
 --------------------------------------------------------------------------------
-# Re Borin Tuono-d'Inverno
+# Re Borin Tuono-d'Inverno (Il Sovrano Caduto delle Tempeste)
 
 > [!infobox] Identikit
 > - **Razza:** `= this.razza`
-> - **Titolo:** Legittimo Re delle Tempeste / Araldo di [[Stronmaus]]
-> - **Dimora:** `= this.luogo`
-> - **Divinità:** `= this.divinita`
+> - **Titolo:** Sovrano Caduto delle Tempeste / Flagello delle Mura
+> - **Padrona attuale:** [[Beriasil]] (*Mist of Undeath*)
 > - **Stato:** `= this.stato`
 
-## Storia e Risveglio
-Antico e nobile sovrano dei [[Giganti|Giganti delle Tempeste]], custode legittimo del **[[Castello del Re delle Tempeste]]** sulle vette delle [[Mura di Beren]] e del sacro artefatto noto come **[[Cuore della Tempesta]]**. Nel **1925 C.D.**, obbedendo al decreto di [[Annam]], entrò nel **letargo pietrificato** nelle camere runiche sotto la cittadella insieme alla sua guardia reale, in attesa che il mondo fosse pronto al nuovo *Ordning*.
+## Storia e Corruzione nelle Nebbie
+Antico e possente sovrano dei [[Giganti|Giganti delle Tempeste]], signore legittimo del **[[Castello del Re delle Tempeste]]** sulle vette delle [[Mura di Beren]] e antico custode del **[[Cuore della Tempesta]]**. Nel **1925 C.D.** entrò nel letargo pietrificato insieme a tutta la sua corte, ma il cataclisma e l'espansione delle [[Nebbie]] dello [[Shadowfell]] richiamate da **[[Beriasil]]** hanno profanato le sale del castello prima del risveglio naturale dell'*Ordning*.
 
-Quando la scomparsa di tutto l'[[arcanio]] durante il **[[Cielo cremisi]]** ha infranto i sigilli di pietra e risvegliato [[Annam]], Borin si è destato dal sonno millenario scoprendo una triplice offesa:
-1. L'usurpazione e la morte del popolano impostore **[[Re Arwin]]** (già eliminato dal [[Laughing Cyclops]]).
-2. Il furto e la corruzione del **[[Cuore della Tempesta]]** per mano della draghessa nera **[[Beriasil]]**, che lo usa per alimentare le [[Nebbie]] nella [[Foresta Nera]].
-3. La profanazione negromantica delle tombe dei giganti nelle [[Mura di Beren]], rianimati come zombie d'assedio nell'Orda di Beriasil.
+Sfruttando il potere corrotto del **[[Cuore della Tempesta]]** (sottratto al [[Laughing Cyclops]]) e la magia negromantica delle sue nebbie, **Beriasil ha rianimato Re Borin e tutta la sua corte di Giganti delle Tempeste come non-morti**, trasformando il legittimo sovrano dei cieli nell'ariete d'assedio più devastante della sua **Orda delle Nebbie** in marcia verso [[Nova]] (**48 Krisa 5129**).
 
 ## Ruolo nell'Assedio di Nova (48 Krisa 5129)
-Mosso sia dal debito d'onore verso gli avventurieri che hanno liberato il suo trono dall'impostore Arwin sia dal dovere di riconquistare il vertice dell'Ordning uccidendo un drago antico, Borin scende dalle [[Mura di Beren]] durante l'assedio di [[Nova]] il **48 Krisa**:
-* **Contro Beriasil:** Affronta direttamente la draghessa nera nei cieli sopra Nova per strapparle il **[[Cuore della Tempesta]]** e purificarlo dalla corruzione dello [[Shadowfell]], dissolvendo le [[Nebbie]] che soffocano [[Scorfca]].
-* **Alleato dei PG:** Riconosce in [[Ghelea Windweaver]] (e nei suoi compagni superstiti del [[Laughing Cyclops]]) i degni portatori passati del Globo, offrendo supporto atmosferico e protezione dalle schiere di giganti non-morti.
+* **Avanguardia dell'Orda:** Borin marcia davanti alle schiere non-morte affiancato dalla sua corte spettrale di giganti, scatenando tempeste di fulmini necrotici contro le mura di [[Nova]].
+* **Punto Debole (Il Cuore della Tempesta):** La volontà di Borin è incatenata alla corruzione del [[Cuore della Tempesta]] brandito da Beriasil; strappare o purificare il Globo (o colpire Borin con danni radianti consacrati a [[Stronmaus]]) spezza il vincolo negromantico concedendo finalmente riposo al sovrano e alla sua corte.
 
 ---
 
-## 📜 Statblock: RE BORIN TUONO-D'INVERNO (Storm Giant Sovereign)
-*Huge Giant, Chaotic Good*
+## 📜 Statblock: RISEN KING BORIN (Undead Storm Giant Sovereign)
+*Huge Undead (Giant), Chaotic Evil*
 
-- **Armor Class:** 20 (Runic Storm Plate)
+- **Armor Class:** 20 (Blackened Runic Storm Plate)
 - **Initiative:** +8 (18)
-- **Hit Points:** 299 (26d12 + 130)
+- **Hit Points:** 315 (26d12 + 146)
 - **Speed:** 50 ft., fly 50 ft. (hover), swim 50 ft.
 
 | STR | DEX | CON | INT | WIS | CHA |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 29 (+9) | 14 (+2) | 20 (+5) | 18 (+4) | 20 (+5) | 20 (+5) |
+| 29 (+9) | 12 (+1) | 22 (+6) | 14 (+2) | 16 (+3) | 18 (+4) |
 
-- **Saving Throws:** Str +15, Con +11, Wis +11, Cha +11
-- **Skills:** Arcana +10, Athletics +15, History +10, Insight +11, Perception +11
-- **Damage Resistances:** cold
-- **Damage Immunities:** lightning, thunder
-- **Senses:** truesight 60 ft., passive Perception 21
-- **Languages:** Common, Draconic, Giant, Primordial
-- **Challenge:** 20 (25,000 XP; PB +6)
+- **Saving Throws:** Str +15, Con +12, Wis +9, Cha +10
+- **Skills:** Athletics +15, Intimidation +10, Perception +9
+- **Damage Vulnerabilities:** radiant
+- **Damage Resistances:** cold; bludgeoning, piercing, and slashing from nonmagical attacks
+- **Damage Immunities:** lightning, necrotic, poison, thunder
+- **Condition Immunities:** charmed, exhaustion, frightened, paralyzed, poisoned
+- **Senses:** truesight 60 ft., passive Perception 19
+- **Languages:** Understands Common, Draconic, Giant, and Primordial
+- **Challenge:** 21 (33,000 XP; PB +7)
 
 ### Traits
 * **Amphibious:** Borin can breathe air and water.
 * **Legendary Resistance (3/Day):** If Borin fails a saving throw, he can choose to succeed instead.
 * **Magic Resistance:** Borin has Advantage on saving throws against spells and other magical effects.
-* **Tempest Aura:** Unnatural fog and mist (including [[Beriasil]]'s *Mist of Undeath*) within 60 feet of Borin are dispersed by howling winds. Allied creatures within 30 feet of Borin have resistance to lightning and thunder damage.
+* **Aura of the Corrupted Tempest:** Blackened storm clouds and necrotic mist swirl in a 30-foot Emanation around Borin (Heavily Obscured to creatures without truesight or blindsight). Enemies starting their turn in the area take **14 (4d6) Necrotic damage** and cannot regain Hit Points until the start of their next turn.
 
 ### Actions
-* **Multiattack:** Borin makes two *Runic Stormblade* attacks or two *Lightning Strike* attacks.
-* **Runic Stormblade (Greatsword):** *Melee Weapon Attack:* +15 to hit, reach 10 ft., one target. *Hit:* 30 (6d6 + 9) Slashing damage plus 14 (4d6) Lightning damage. If the target is a Dragon or an Undead, it takes an extra 14 (4d6) Thunder damage.
-* **Lightning Strike:** *Ranged Spell Attack:* +11 to hit, range 500 ft., one target. *Hit:* 45 (10d8) Lightning damage, and the target must succeed on a **DC 19 Constitution saving throw** or be **Blinded** and **Deafened** until the end of its next turn.
-* **Call of the True King (Recharge 5–6):** Borin speaks a word of power in ancient [[Runico]]. Each Undead Giant within 120 feet of him must make a **DC 19 Wisdom saving throw**, taking **55 (10d10) Radiant damage** on a failed save (or half on a success) as its ancestral spirit is released from necromantic control.
-* **Spellcasting:** Borin casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (**spell save DC 19**):
-  * *At Will:* *Detect Magic*, *Feather Fall*, *Gust of Wind*, *Levitate*
-  * *3/Day Each:* *Call Lightning* (5th-level), *Chain Lightning*, *Control Weather*
+* **Multiattack:** Borin makes two *Necrotic Stormblade* attacks or two *Blighted Lightning* attacks.
+* **Necrotic Stormblade (Greatsword):** *Melee Weapon Attack:* +15 to hit, reach 10 ft., one target. *Hit:* 30 (6d6 + 9) Slashing damage plus 18 (4d8) Necrotic or Lightning damage (Borin's choice).
+* **Blighted Lightning:** *Ranged Spell Attack:* +10 to hit, range 500 ft., one target. *Hit:* 45 (10d8) Lightning and Necrotic damage, and the target must succeed on a **DC 19 Constitution saving throw** or be **Blinded** and **Deafened** until the end of its next turn.
+* **Spellcasting:** Borin casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (**spell save DC 18**):
+  * *At Will:* *Detect Magic*, *Fog Cloud*, *Gust of Wind*
+  * *3/Day Each:* *Call Lightning* (5th-level, deals Necrotic/Lightning), *Chain Lightning*, *Control Weather*
 
 ### Legendary Actions (3/Round)
-* **Wind Step:** Borin flies up to 30 feet without provoking opportunity attacks.
-* **Thunderous Rebuke:** Borin makes one *Lightning Strike* attack against a creature that dealt damage to him or an ally since his last turn.
-* **Shatter the Mists (Costs 2 Actions):** Borin slams his greatsword, creating a 30-foot-radius shockwave. Each enemy in the area must succeed on a **DC 23 Strength saving throw** or take **22 (4d10) Thunder damage** and be knocked **Prone**.
+* **Mist Step:** Borin teleports up to 40 feet into an area of mist or dim light without provoking opportunity attacks.
+* **Thunderous Rebuke:** Borin makes one *Blighted Lightning* attack against a creature that dealt damage to him since his last turn.
+* **Shatter the Walls (Costs 2 Actions):** Borin slams his greatsword, creating a 30-foot-radius shockwave (deals double damage to structures). Each enemy in the area must succeed on a **DC 23 Strength saving throw** or take **27 (5d10) Thunder damage** and be knocked **Prone**.
 
 --------------------------------------------------------------------------------
 FILE: Persone\NPC\Re Gutland.md
@@ -12468,7 +12464,7 @@ Antica fortezza ciclopica arroccata tra le vette più alte delle [[Mura di Beren
 Durante il viaggio da [[Caos]] verso [[Scorfca]] (quando la taverna [[Laughing Cyclops]] era ancora volante), il gruppo assaltò il castello, **uccise Re Arwin** (insieme ai suoi *6 Aarakocra*, *6 Koboldi del Fulmine* e *2 Elementali del Vento*) e permise a [[Ghelea Windweaver]] di sintonizzarsi con il **[[Cuore della Tempesta]]** — in seguito sottratto da [[Beriasil]] dopo la prima sconfitta del party.
 
 ## Spunti per il Finale (Dopo il Cielo Cremisi)
-Con il ritorno dei [[Giganti]] dopo il [[Cielo cremisi]], **[[Re Borin Tuono-d'Inverno]]**, il legittimo sovrano del castello, si è risvegliato dal letargo pietrificato proprio mentre [[Beriasil]] marcia su [[Nova]] brandendo il loro sacro **[[Cuore della Tempesta]]** e profanando le sepolture dei giganti nelle [[Mura di Beren]].
+Con l'espansione delle [[Nebbie]] richiamate da [[Beriasil]] tramite il **[[Cuore della Tempesta]]**, il legittimo sovrano del castello **[[Re Borin Tuono-d'Inverno]]** e tutta la sua corte di Giganti delle Tempeste sono stati **rianimati come non-morti** ancora prima di potersi risvegliare dal letargo pietrificato, marciando ora nell'avanguardia dell'Orda di Beriasil verso [[Nova]] (**48 Krisa 5129**).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Castelli, Ville e domini\Castello del vassallo.md
@@ -14982,7 +14978,7 @@ Un'élite di primi mortali guidata dagli arcanisti **Azor-Vex** rifiutò il giog
 * **La Casata [[Neronis]]:** I pochi Azor-Vex sopravvissuti si fusero con i *Kirindei*, tramandando la propria mutazione arcana nel sangue. Da questa stirpe nacque **[[Ottavius Neronis]]**, che ereditò una naturale **immunità alle influenze planari**, la capacità di spezzare i vincoli magici elfici e il dominio sulle reliquie dei suoi antenati — come la **Spada del Re** conficcata a [[Nova]], un catalizzatore planare Azor-Vex riforgiato per proteggere [[Scorfca]] dalle incursioni dell'[[Piano dell'abisso]] e dello [[Shadowfell]].
 * **Le Fondamenta delle Capitali:** Le grandi capitali umane di [[Kirin]] (inclusa [[Nova]]) non nacquero su terre vergini, ma furono edificate sopra le antiche fortezze-sigillo degli **[[Azor-Vex]] (ԱՊԿՂ-ՆԵՈ)**, erette per contenere le faglie planari dell'Abisso legate a [[Fraz-Urb'luu]].
 * **La Serratura di Sangue dei Neronis:** I sigilli della *Spada del Re* e dei pilastri di [[Nova]] furono vincolati esclusivamente al codice genetico della stirpe [[Neronis]] / [[Azor-Vex]]. Proprio perché la casata [[Garember]] è priva di tale lignaggio, Aelian [[Garember]] ha dovuto possedere il clone [[Kai]] per poter impugnare la *Spada del Re* e invertire la serratura planare.
-* **Il Disegno Consapevole di Aelian Garember:** Studiando i testi trafugati degli [[Azor-Vex]], Aelian [[Garember]] ha stretto un patto deliberato con [[Fraz-Urb'luu]], progettando personalmente il cerchio sacrificale nelle mura di [[Nova]] per drenare le anime dei nobili del [[Noble Congress]] (attirati con l'inganno dell'incoronazione del falso Re [[Kai]]) e aprire le porte al Principe Demoniaco in cambio del potere assoluto sul mondo. Arthur ([[Sir Garember III]]) è però riuscito a decifrare le glosse originali degli [[Azor-Vex]] su come richiudere i quattro pilastri runici prima di cadere sotto l'anello di [[Iselda]].
+* **Il Doppio Inganno & il Sifone di Ascensione di Aelian Garember:** Studiando i testi trafugati degli [[Azor-Vex]], Aelian [[Garember]] ha progettato un piano a doppio taglio: mentre finge di voler aprire un portale per [[Fraz-Urb'luu]] tramite lo [[Scettro dell'Inganno Abissale]] e attira i nobili del [[Noble Congress]] a [[Nova]] con l'inganno dell'incoronazione del falso Re [[Kai]], i **quattro pilastri runici degli Azor-Vex** sono in realtà calibrati per **intrappolare l'avatar del Principe Demoniaco e sifonare insieme le anime dei nobili e l'essenza abissale**, creando una fonte artificiale di energia divina per spezzare i limiti della mortalità e ascendere a Semi-Dio. Arthur ([[Sir Garember III]]) è però riuscito a decifrare le glosse originali degli [[Azor-Vex]] su come richiudere i quattro pilastri prima di cadere sotto l'anello di [[Iselda]].
 
 --------------------------------------------------------------------------------
 FILE: Storia\Calendario e Festività di Kirin.md

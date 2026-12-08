@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 13:09
+Aggiornato al: 2026-12-08 14:32
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -10421,28 +10421,21 @@ FILE: Piani\Piani di mezzo\Mondo\Paesi\Ferian.md
 
 ## Mappa Interattiva di Ferian
 ```leaflet
-id: Ferian_City_Map
-image: [[ferian (1).png]]
+id: Ferian_Nuova_Pulita
+image: [[ferian.png]]
 bounds: [[0,0], [4186, 4007]]
-height: 650px
-width: 95%
+height: 750px
+width: 100%
 lat: 2093
 long: 2003
 minZoom: -3
 maxZoom: 1
-defaultZoom: -2
+defaultZoom: -2.5
 zoomDelta: 0.5
 unit: m
 scale: 0.25
 recenter: false
 darkmode: false
-marker: default, 2093, 2003, [[Laughing Cyclops]] — Cuore Civico & Bastione
-marker: default, 2250, 2150, [[Palazzo di Lady Ciri]] (Ex Residenza & Caveau)
-marker: default, 1950, 1850, Quartieri dei Profughi & Nuova Cinta Muraria
-marker: default, 2100, 1750, Caserma della Milizia Cittadina (Odgal, Elara & Barrack)
-marker: default, 1900, 2150, Consorzio Artigiani & Fucine (Azzumir, Arold & Workshop)
-marker: default, 2200, 1850, Spezieria Pubblica & Infermeria (Marigold, Aquina & Hazel)
-marker: default, 2050, 2250, Biblioteca & Archivio Civico (Giovanna Narci & Paola)
 ```
 
 ## Panoramica e Atmosfera
@@ -10452,7 +10445,7 @@ Fino a tempi recenti era amministrata dalla raffinata nobildonna **[[Lady Ciri]]
 
 ## Luoghi Principali & Istituzioni Cittadine
 * **Il [[Laughing Cyclops]]:** La locanda-bastione gestita dagli avventurieri, divenuta l'agorà sociale, il centro di coordinamento e il fulcro delle difese di [[Ferian]].
-* **La Milizia Cittadina (Barrack & Training Area):** I 20 difensori addestrati da **Odgal** ed **Elara** non sono più semplici guardie private della taverna, ma costituiscono la **guardia ufficiale di [[Ferian]]**, pattugliando le nuove mura (*Reed, Tilda, Brennan*), gestendo i sistemi d'allarme alle porte (*Tobias*) e vigilando sui flussi dei profughi (*Mila*).
+* **La Milizia Cittadina (Barrack & Training Area):** I 20 difensori addestrati da **Odgal** ed **Elara** costituiscono la **guardia ufficiale di [[Ferian]]**, pattugliando le nuove mura (*Reed, Tilda, Brennan*), gestendo i sistemi d'allarme alle porte (*Tobias*) e vigilando sui flussi dei profughi (*Mila*).
 * **Il Consorzio degli Artigiani & Fucine (Workshop & Smithy):** Guidato da **Azzumir**, **Ivo Goreta** e **Arold Dolmen**, rifornisce la città di opere in legno e pietra, inferriate, meccanismi per i cancelli e armi per la milizia.
 * **La Spezieria Pubblica & Infermeria (Garden & Greenhouse):** Gestita da **Marigold**, **Aquina** e **Hazel**, cura i feriti, assiste i profughi e monitora la salute della popolazione.
 * **La Biblioteca & Archivio Civico (Library, Archive & Scriptorium):** **Giovanna Narci**, **Paola** e **Frelcorth Freethorne** hanno ricostruito la memoria scritta della città dopo l'incendio della vecchia biblioteca, custodendo mappe e registri civili.

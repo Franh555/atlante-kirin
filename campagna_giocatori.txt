@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 14:49
+Aggiornato al: 2026-12-08 14:53
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -10446,6 +10446,7 @@ Nata come un piccolo borgo boschivo nel cuore della [[Foresta Nera]] (all'intern
 Fino a tempi recenti era amministrata dalla raffinata nobildonna **[[Lady Ciri]]** (in realtà un **Drago Rosa Antico** sotto copertura); oggi la sicurezza, l'artigianato e la vita civile ruotano attorno alle istituzioni nate dal **[[Laughing Cyclops]]**.
 
 ## Luoghi Principali & Istituzioni Cittadine
+* **Il Concilio Civico (Vecchio Palazzo Comunale):** Organo di governo cittadino istituito dopo la caduta di [[Lady Ciri]] per amministrare [[Ferian]] in assenza degli avventurieri. Si riunisce nel **Vecchio Palazzo Comunale** ed è composto dai portavoce delle principali istituzioni: **Lyra** e **Coramin** (per il [[Laughing Cyclops]] e i commerci), **Odgal** ed **Elara** (per la Milizia Cittadina), **Azzumir** (per il Consorzio Artigiani e le opere murarie), **Marigold** e **Hazel** (per la Spezieria e l'assistenza ai profughi) e **Giovanna Narci** (per l'Archivio e i registri civici).
 * **Il [[Laughing Cyclops]]:** La locanda-bastione gestita dagli avventurieri, divenuta l'agorà sociale, il centro di coordinamento e il fulcro delle difese di [[Ferian]].
 * **La Milizia Cittadina (Barrack & Training Area):** I 20 difensori addestrati da **Odgal** ed **Elara** costituiscono la **guardia ufficiale di [[Ferian]]**, pattugliando le nuove mura (*Reed, Tilda, Brennan*), gestendo i sistemi d'allarme alle porte (*Tobias*) e vigilando sui flussi dei profughi (*Mila*). In caso di emergenza o assedio, i 20 veterani fungono da ufficiali per inquadrare una **leva cittadina di ~80 popolani e profughi**, equipaggiati con armi e scudi di riserva forniti dai fabbri **Arold Dolmen** e **Azzumir**.
 * **Il Consorzio degli Artigiani & Fucine (Workshop & Smithy):** Guidato da **Azzumir**, **Ivo Goreta** e **Arold Dolmen**, rifornisce la città di opere in legno e pietra, inferriate, meccanismi per i cancelli e armi per la milizia.

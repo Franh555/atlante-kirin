@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 11:27
+Aggiornato al: 2026-12-08 11:32
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -9050,14 +9050,9 @@ Complessi blindati ad alta sicurezza finanziati dal governo nanico per la ricerc
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Laughing Cyclops.md
 --------------------------------------------------------------------------------
-# 🍺 The Laughing Cyclops (Taverna & Bastione)
+# The Laughing Cyclops
 
-> [!infobox] Scheda Bastione (Regole DMG 2024 — Livello 17+)
->
-> *   **Tipologia:** Taverna Fortificata & Base Operativa Itinerante/Fissa
-> *   **Livello Party:** 17 (fino a **6 Strutture Speciali** attive)
-> *   **Staff & Custodi:** Igor (cocchiere/custode carrozza aerea & 4 ippogrifi), personale di locanda e rete di contatti di [[Garion]].
-> *   **Collegamenti:** [[Cerchio di Teletrasporto]] collegato direttamente alla cantina di [[Dimora Porian]] a [[Nova]].
+Ridente taverna che si è stabilita a [[Ferian]], amministrata e usata come bastione e proprietà immobiliare degli avventurieri (ex [[Ghelea Windweaver]], [[Yurosel]]), [[Sariel]] e [[Morthor Akmir]], [[Indril Frevial]], [[Zagresh]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Leeky Vial.md

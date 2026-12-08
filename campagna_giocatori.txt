@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-07 22:50
+Aggiornato al: 2026-12-08 10:43
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -11515,19 +11515,6 @@ FILE: Storia\Azor-Vex.md
 > - **Epoca:** Pre-[[cataclisma divergente]] ([[primo impero Elfico]] e [[secondo impero elfico]])
 > - **Esponenti Leggendari:** [[Karathor]], [[Ottavius Neronis]]
 > - **Eredi Biologici:** Casata **[[Neronis]]** ([[Karion il folle]], [[Kai]])
-
-## Origini e Ascesa su Prais
-Secondo la dottrina ufficiale della [[Sacra rota]], tutti gli [[Umani]] (*Kirindei* creati da [[Azorian]]) rimasero schiavi degli [[Elfi]] fino alla rivolta dei [[Kirenay]] (`4137 C.D.`). La verità — custodita negli archivi sigillati della [[Grande Biblioteca di Ertan]] — racconta una storia ben diversa.
-
-Un'élite di primi mortali guidata dagli arcanisti **Azor-Vex** rifiutò il giogo degli [[Imperituri]] elfici, rifugiandosi nelle profondità sotterranee tra l'[[uramana]] e le caldere vulcaniche del [[Surtur]]. Consapevoli della brevità della vita umana rispetto all'immortalità elfica, gli Azor-Vex svilupparono una **scienza arcana e planare spietata e rivoluzionaria**, fondendo i caratteri rubati al [[Linkar]] con i [[01_Alfabeto_Primordiale_Draconico|Glifi degli Antichi]]:
-
-1. **I Sigilli Planari (*Vex*):** Appresero come incidere geometrie arcane nella pietra e nei metalli per isolare intere regioni dall'ingerenza delle [[Divinità]] e dei piani esterni (tecnica poi studiata da Aelian [[Garember]] per erigere le mura di [[Nova]]).
-2. **La Dominazione dell'[[arcanio]] e delle Anime:** Furono i primi mortali a comprendere che l'[[Energia magica]] e l'essenza delle anime condividono la stessa natura, sperimentando l'estrazione energetica e i confini tra vita e [[Non-morte]].
-3. **[[Karathor]], il Supremo Tessitore:** Il più grande arcanista degli Azor-Vex fu **[[Karathor]]**, che scrutò il cosmo fino a deviare la **[[Cometa di Karathor]]** (*Karathor-Lith*), salvando i popoli mortali dai [[Draghi]] ma varcando al contempo le soglie proibite della morte e dell'oblio.
-
-## La Cancellazione e il Sangue dei Neronis
-* **L'Epurazione:** Al termine de [[La guerra degli immortali]] e del [[cataclisma divergente]] (`Anno 0`), gli [[Imperituri]] superstiti e il clero nascente della [[Sacra rota]] rasero al suolo le roccaforti degli Azor-Vex, cancellandone il nome dal [[Linkar]] affinché nessun umano osasse più sfidare gli dei.
-* **La Casata [[Neronis]]:** I pochi Azor-Vex sopravvissuti si fusero con i *Kirindei*, tramandando la propria mutazione arcana nel sangue. Da questa stirpe nacque **[[Ottavius Neronis]]**, che ereditò una naturale **immunità alle influenze planari**, la capacità di spezzare i vincoli magici elfici e il dominio sulle reliquie dei suoi antenati — come la **Spada del Re** conficcata a [[Nova]], un catalizzatore planare Azor-Vex riforgiato per proteggere [[Scorfca]] dalle incursioni dell'[[Piano dell'abisso]] e dello [[Shadowfell]].
 
 --------------------------------------------------------------------------------
 FILE: Storia\Calendario e Festività di Kirin.md

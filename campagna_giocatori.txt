@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 14:53
+Aggiornato al: 2026-12-08 14:56
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -1125,6 +1125,34 @@ Dipende dalle capacità dell'incantatore e da quanto riesce ad estrapolare energ
 Quando un incantatore sale di livello 
 
 Per la creazione degli oggetti magici serve solo la volontà di infondere [[energia magica]] in un oggetto
+
+--------------------------------------------------------------------------------
+FILE: Palazzo Comunale.md
+--------------------------------------------------------------------------------
+# Palazzo Comunale
+
+> [!infobox] Scheda Edificio
+> - **Città:** `= this.luogo`
+> - **Istituzione:** `= this.organo`
+> - **Stato attuale:** `= this.stato`
+
+## Storia e Architettura
+Antico edificio a due piani costruito in pietra scura locale e robuste travi della [[Foresta Nera]], situato nel cuore di **[[Ferian]]**. Quando l'abitato era ancora un piccolo villaggio di boscaioli, ospitava l'ufficio del borgomastro e le assemblee del borgo; durante gli anni di amministrazione nobiliare di **[[Lady Ciri]]** era rimasto in disuso come semplice archivio secondario, poiché ogni decisione veniva presa nel suo palazzo signorile.
+
+Con la rivelazione della vera natura draconica di Lady Ciri e la sua morte (**37 Krisa 5129**), gli artigiani del **[[Laughing Cyclops]]** (**Azzumir** e **Ivo Goreta**) hanno consolidato e riaperto la struttura, trasformandola nella sede ufficiale del **Concilio Civico**.
+
+## Il Concilio Civico (Governo di [[Ferian]])
+In assenza degli avventurieri del **[[Laughing Cyclops]]**, l'amministrazione degli ~1.200 cittadini, la gestione dei profughi e la difesa delle nuove mura sono affidate al **Concilio Civico**, che si riunisce qui ogni giorno:
+* **Lyra & Coramin:** Portavoce del [[Laughing Cyclops]], gestiscono le finanze civiche, i rifornimenti e i rapporti con i mercanti di passaggio.
+* **Odgal & Elara:** Comandanti della **Milizia Cittadina** (i 20 veterani della Barrack e gli ~80 miliziani della leva d'emergenza).
+* **Azzumir:** Maestro costruttore e portavoce del Consorzio Artigiani, responsabile della manutenzione delle nuove mura e delle porte cittadine.
+* **Marigold & Hazel:** Responsabili della Spezieria Pubblica, dell'infermeria e dell'assistenza sanitaria ai profughi.
+* **Giovanna Narci:** Cancelliera civica, custode dei registri della popolazione e delle mappe del territorio.
+
+## Ambienti Principali
+* **Sala del Concilio (Primo Piano):** Ampia sala con un tavolo circolare in quercia scura dove i rappresentanti delle istituzioni coordinano i turni di guardia, il razionamento e le emergenze legate alle [[Nebbie]].
+* **Ufficio del Censimento e dei Profughi (Piano Terra):** Sportello gestito da **Giovanna Narci** con il supporto di **Mila** per registrare i nuovi arrivati, assegnare alloggi nei quartieri esterni (come *Oak Heath*) e organizzare i turni della leva cittadina.
+* **Posto di Guardia & Staffette:** Presidio permanente collegato tramite le staffette rapide di **Reed** alle cinque porte delle mura e alla caserma della milizia.
 
 --------------------------------------------------------------------------------
 FILE: Persone\00_Indice_Persone.md
@@ -10446,7 +10474,7 @@ Nata come un piccolo borgo boschivo nel cuore della [[Foresta Nera]] (all'intern
 Fino a tempi recenti era amministrata dalla raffinata nobildonna **[[Lady Ciri]]** (in realtà un **Drago Rosa Antico** sotto copertura); oggi la sicurezza, l'artigianato e la vita civile ruotano attorno alle istituzioni nate dal **[[Laughing Cyclops]]**.
 
 ## Luoghi Principali & Istituzioni Cittadine
-* **Il Concilio Civico (Vecchio Palazzo Comunale):** Organo di governo cittadino istituito dopo la caduta di [[Lady Ciri]] per amministrare [[Ferian]] in assenza degli avventurieri. Si riunisce nel **Vecchio Palazzo Comunale** ed è composto dai portavoce delle principali istituzioni: **Lyra** e **Coramin** (per il [[Laughing Cyclops]] e i commerci), **Odgal** ed **Elara** (per la Milizia Cittadina), **Azzumir** (per il Consorzio Artigiani e le opere murarie), **Marigold** e **Hazel** (per la Spezieria e l'assistenza ai profughi) e **Giovanna Narci** (per l'Archivio e i registri civici).
+* **Il Concilio Civico ([[Palazzo Comunale]]):** Organo di governo cittadino istituito dopo la caduta di [[Lady Ciri]] per amministrare [[Ferian]] in assenza degli avventurieri. Si riunisce nel **[[Palazzo Comunale]]** ed è composto dai portavoce delle principali istituzioni: **Lyra** e **Coramin** (per il [[Laughing Cyclops]] e i commerci), **Odgal** ed **Elara** (per la Milizia Cittadina), **Azzumir** (per il Consorzio Artigiani e le opere murarie), **Marigold** e **Hazel** (per la Spezieria e l'assistenza ai profughi) e **Giovanna Narci** (per l'Archivio e i registri civici).
 * **Il [[Laughing Cyclops]]:** La locanda-bastione gestita dagli avventurieri, divenuta l'agorà sociale, il centro di coordinamento e il fulcro delle difese di [[Ferian]].
 * **La Milizia Cittadina (Barrack & Training Area):** I 20 difensori addestrati da **Odgal** ed **Elara** costituiscono la **guardia ufficiale di [[Ferian]]**, pattugliando le nuove mura (*Reed, Tilda, Brennan*), gestendo i sistemi d'allarme alle porte (*Tobias*) e vigilando sui flussi dei profughi (*Mila*). In caso di emergenza o assedio, i 20 veterani fungono da ufficiali per inquadrare una **leva cittadina di ~80 popolani e profughi**, equipaggiati con armi e scudi di riserva forniti dai fabbri **Arold Dolmen** e **Azzumir**.
 * **Il Consorzio degli Artigiani & Fucine (Workshop & Smithy):** Guidato da **Azzumir**, **Ivo Goreta** e **Arold Dolmen**, rifornisce la città di opere in legno e pietra, inferriate, meccanismi per i cancelli e armi per la milizia.

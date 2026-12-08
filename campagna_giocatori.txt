@@ -7918,6 +7918,27 @@ La città ad anello, la città dei portali, la città capitale del multiverso.
 A controllare la città vi è [[La Dama del Dolore]]
 
 --------------------------------------------------------------------------------
+FILE: Piani\Piani di mezzo\Mondo\Catene montuose\uramana.md
+--------------------------------------------------------------------------------
+# Uramana
+
+> [!infobox] Scheda Geografica
+> - **Continente:** `= this.continente`
+> - **Confine:** `= this.regioni`
+> - **Primato:** Vetta più alta di [[Kirin]]
+> - **Connessioni:** `= this.collegamenti`
+
+## Panoramica e Geografia
+L'**Uramana** è la montagna più alta dell'intero pianeta **[[Kirin]]**, un titanico massiccio dalle vette perennemente ammantate di ghiacci e nuvole che si erge sul continente di **[[Vishar]]**, segnando il confine naturale e geografico tra le terre di **[[Ea]]** e quelle di **[[Ada]]**.
+
+Fin dall'epoca antica funge da spartiacque climatico e culturale per i popoli del continente occidentale, con passi montani impervi battuti da bufere perenni e versanti ricchi di giacimenti minerari e vene cristalline.
+
+## Le Profondità dell'[[Underdark]] e [[Arborea]]
+* **Risonanza con [[Arborea]]:** La massa rocciosa ciclopica dell'Uramana è uno dei principali punti di contatto materiale con **[[Arborea]]** (il Piano Elementale della Terra), attirando elementali della terra, [[Xorn]] e creature delle profondità.
+* **La Capitale [[Dunadrar]]:** Nelle viscere più profonde sotto il massiccio si estende l'**[[Underdark]]** del vecchio continente, dove sorge la grande capitale [[Drow]] di **[[Dunadrar]]**, protetta da chilometri di roccia viva.
+* **Gallerie Sotterranee:** Antiche faglie e reti di caverne naturali collegano i livelli inferiori dell'Uramana fino alle gallerie abissali che si diramano sotto **[[Baal-Dor]]**.
+
+--------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Città\Aberdin.md
 --------------------------------------------------------------------------------
 ```leaflet  
@@ -8954,7 +8975,7 @@ Situata nello [[Shadowfell]] (sul pianeta [[Korosel]], ai piedi del [[Monte Crem
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Città\Dunadrar.md
 --------------------------------------------------------------------------------
-Capitale dei [[Drow]] situata nelle ptofondità dell'[[uramana]], capitale dell'[[Underdark]] del vecchio continente.
+Capitale dei [[Drow]] situata nelle profondità dell'[[uramana]], capitale dell'[[Underdark]] del vecchio continente.
 Clan:
 		Deren Odierna matriarca: Commercio
 		 Fruh-Gar

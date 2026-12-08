@@ -8933,7 +8933,7 @@ darkmode: false ### marker
 ```
 
 ## Geografia & Scuole
-* **Posizione:** Insediamento affacciato sulla sponda occidentale del [[Mare delle stelle cadute]].
+* **Posizione:** Insediamento affacciato sulla sponda orientale del [[Mare delle stelle cadute]] ([[Reckcha]]).
 * **Collegio delle Stelle Cadute:** Osservatorio e circolo di studiosi, alchimisti e arcanisti che analizzano i frammenti celesti piovuti nel mare interno.
 
 --------------------------------------------------------------------------------
@@ -8958,7 +8958,7 @@ darkmode: false ### marker
 ```
 
 ## Geografia & Scuole
-* **Posizione:** Città costiera affacciata sulla sponda nord-occidentale del [[Mare delle stelle cadute]].
+* **Posizione:** Città costiera affacciata sulla sponda nord-orientale del [[Mare delle stelle cadute]] ([[Reckcha]]).
 * **La Fucina delle Scaglie Antiche:** Storiche gilde di conciatori draconici e armaioli che lavorano pelli di drago e ferro meteorico raccolto lungo le rive del bacino.
 
 --------------------------------------------------------------------------------
@@ -9205,7 +9205,7 @@ darkmode: false ### marker
 ```
 
 ## Società, Storia Recente & Tradizioni
-* **Posizione & Cultura:** Città portuale situata lungo la costa occidentale di [[Reckcha]], a nord delle *Foreste del letto dei re* (lontana dal [[Mare delle stelle cadute]]). È nota per una rigida società patriarcale e fortemente misogina regolata da severi dogmi religiosi.
+* **Posizione & Cultura:** Città portuale situata lungo la costa nord-occidentale di [[Reckcha]], affacciata sull'Oceano di Keruset a nord del [[Mare delle stelle cadute]] (lontana dal [[Mare delle stelle cadute]]). È nota per una rigida società patriarcale e fortemente misogina regolata da severi dogmi religiosi.
 * **L'Attentato delle Mura e il Tarrasque:** Durante gli eventi della campagna precedente, una cellula di terroristi innescata dalla vecchia compagnia su istruzione di [[Eleonor Gaunt|Eleonor]] fece esplodere le mura cittadine, lasciando Gilderall aperta e in balia del **Tarrasque** che da lungo tempo terrorizzava la regione.
 * **Gilda dei Navigatori del Vento Occidentale:** Scuole pratiche di marineria, cartografia costiera e scaldi narratori.
 
@@ -9322,7 +9322,7 @@ darkmode: false ### marker
 ```
 
 ## Geografia
-* **Posizione:** Città settentrionale di [[Upporon]], affacciata sulla sponda sud-occidentale del [[Mare delle stelle cadute]].
+* **Posizione:** Città settentrionale di [[Upporon]], affacciata sulla sponda meridionale del [[Mare delle stelle cadute]] ([[Upporon]], subito a nord del [[Porto dei regni umani]]).
 
 ## Scuole e Tradizioni
 * **Accademia delle Lame d'Inverno:** Collegio cavalleresco e di scherma pesante che presidia la sponda sud-ovest del [[Mare delle stelle cadute]] con acciaio tempra-gelo e tattica difensiva.
@@ -11234,7 +11234,7 @@ darkmode: false ### marker
 ```
 
 ## Geografia
-* **Posizione:** Città settentrionale di [[Upporon]], affacciata sulla sponda sud-orientale del [[Mare delle stelle cadute]].
+* **Posizione:** Città settentrionale di [[Upporon]], affacciata sulla sponda sud-orientale del [[Mare delle stelle cadute]] ([[Upporon]], verso l'entroterra di [[Tar]]).
 
 ## Scuole e Tradizioni
 * **Osservatorio delle Maree Stellari:** Istituto di Divinazione, Cartografia e Navigazione Notturna affacciato sulla sponda sud-est del [[Mare delle stelle cadute]], dedicato allo studio dei frammenti celesti.
@@ -11337,77 +11337,77 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Catena 
 --------------------------------------------------------------------------------
 # Catena del Dorso del Drago
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Mohad]] — tra [[Feranirak]] e [[Rishtar]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Catena delle mura innevate.md
 --------------------------------------------------------------------------------
 # Catena delle mura innevate
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nell'estremo sud-est del continente orientale ([[Rish]] — nella nazione vulcanica e glaciale del [[Surtur]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\catena montuosa del Korazone.md
 --------------------------------------------------------------------------------
 # catena montuosa del Korazone
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Mohad]] — tra [[Rishtar]] e [[Xile]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Catene del Mohadibi.md
 --------------------------------------------------------------------------------
 # Catene del Mohadibi
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel nord-est del continente occidentale ([[Mohad]] — tra [[Koler]] e [[Zuk]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Catene di Gleil.md
 --------------------------------------------------------------------------------
 # Catene di Gleil
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel nord-est del continente orientale ([[Tarh]] — tra [[Omona]], [[Ronan]], [[Roneian]] e [[Urania]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Cime di Shar.md
 --------------------------------------------------------------------------------
 # Cime di Shar
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel nord-ovest del continente orientale ([[Lamb]] — [[Reckcha]], a est del [[Deserto di Shamir]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Colli Aglan.md
 --------------------------------------------------------------------------------
 # Colli Aglan
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Vishar]] — nelle terre di [[Selebor]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\colli Bisha.md
 --------------------------------------------------------------------------------
 # colli Bisha
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel sud-est del continente orientale ([[Rish]] — nella regione di [[Liphia]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Colli Cell.md
 --------------------------------------------------------------------------------
 # Colli Cell
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel nord del continente orientale ([[Tarh]] — nella regione di [[Descoram]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Colli di sabbia.md
 --------------------------------------------------------------------------------
 # Colli di sabbia
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Mohad]] — [[Xile]], ai margini del [[Deserto del Mahibi]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Colli Sel.md
 --------------------------------------------------------------------------------
 # Colli Sel
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel sud del continente occidentale ([[Vishar]] — nelle terre sacre di [[Waganà]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Corona del Re.md
@@ -11434,28 +11434,28 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Denti d
 --------------------------------------------------------------------------------
 # Denti del Nord
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nell'estremo nord-est del continente orientale ([[Tarh]] — nelle terre druidiche di [[Nushafar]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Denti del Sud.md
 --------------------------------------------------------------------------------
 # Denti del Sud
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente orientale ([[Lamb]] — lungo i confini desertici di [[Caos]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Gran passo del Subien.md
 --------------------------------------------------------------------------------
 # Gran passo del Subien
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Vishar]] — valico strategico in [[Selebor]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Montagna di Shares.md
 --------------------------------------------------------------------------------
 # Montagna di Shares
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel sud del continente occidentale ([[Vishar]] — rilievo interno di [[Waganà]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Monte Cremesi.md
@@ -11474,7 +11474,7 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Monti B
 --------------------------------------------------------------------------------
 # Monti Bass
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel continente occidentale ([[Vishar]] — nella repubblica di [[Selebor]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Mura di Beren.md
@@ -11493,7 +11493,7 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Picchi 
 --------------------------------------------------------------------------------
 # Picchi Aghian
 
-Imponente rilievo montuoso di [[Kirin]], ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
+Imponente rilievo montuoso situato nel sud-est del continente orientale ([[Rish]] — tra [[Liphia]] e [[Pursh]]), ricco di passi strategici, giacimenti minerari (un tempo ricchi di [[arcanio]]) e antichi santuari legati ai [[Giganti]] e ai [[Nani]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Catene montuose\Picchi Ghiacciati di Erether.md
@@ -11577,21 +11577,21 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Deserti\Deserto del Mah
 --------------------------------------------------------------------------------
 # Deserto del Mahibi
 
-Vasta distesa arida e sabbiosa del continente di [[Kirin]] ([[Caos]] / [[Mohad]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
+Vasta distesa arida e sabbiosa del continente di [[Kirin]] sul continente occidentale ([[Mohad]] — tra [[Rishtar]], [[Xile]] e [[Zuk]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Deserti\Deserto di Shamir.md
 --------------------------------------------------------------------------------
 # Deserto di Shamir
 
-Vasta distesa arida e sabbiosa del continente di [[Kirin]] ([[Caos]] / [[Mohad]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
+Vasta distesa arida e sabbiosa del continente di [[Kirin]] nel nord-ovest del continente orientale ([[Lamb]] — tra [[Reckcha]] e [[Caos]], ai piedi delle [[Cime di Shar]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Deserti\Deserto di Streil.md
 --------------------------------------------------------------------------------
 # Deserto di Streil
 
-Vasta distesa arida e sabbiosa del continente di [[Kirin]] ([[Caos]] / [[Mohad]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
+Vasta distesa arida e sabbiosa del continente di [[Kirin]] nel nord-est del continente orientale ([[Tarh]] — tra [[Omona]], [[Ronan]] e [[Urania]], a nord delle [[Catene di Gleil]]), percorsa da carovane mercantili tra le oasi fortificate e disseminata di rovine antiche.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Agath.md
@@ -12280,6 +12280,8 @@ FILE: Piani\Piani di mezzo\Mondo\Edifici\Leeky Vial.md
 
 Bottega alchemica gestita da **Yndara** a [[Kingthrone]] ([[Scorfca]]).
 * **Relazione attuale con il party:** Pessima (+100 gp di sovrapprezzo negli scambi e svantaggio / -3 alle prove di Persuasione).
+
+* **Succursale a [[Ferian]] (*Oak Heath*):** Emporio alchemico e mercato gestito dalla mercante [[Yuan-Ti]] nei sobborghi meridionali di [[Ferian]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Occhio di Veshna.md
@@ -13015,7 +13017,7 @@ FILE: Piani\Piani di mezzo\Mondo\Kirin\Maghi Rossi di Shar.md
 
 > [!infobox] Scheda Organizzazione
 >
-> *   **Sede Principale:** [[Cime di Shar]], ai margini orientali del [[Deserto di Shahir]]
+> *   **Sede Principale:** [[Cime di Shar]], ai margini orientali del [[Deserto di Shamir]]
 > *   **Governo:** Magocrazia (Concilio degli **Otto Zulkir**)
 > *   **Allineamento:** Lawful Evil
 > *   **Simbolo:** Un occhio fiammeggiante inscritto in un ottagono cremisi e oro
@@ -13023,7 +13025,7 @@ FILE: Piani\Piani di mezzo\Mondo\Kirin\Maghi Rossi di Shar.md
 ## Storia & Identità su Kirin
 Nati nelle roccaforti inaccessibili delle **[[Cime di Shar]]**, all'altezza dell'equatore di [[Kirin]], i **Maghi Rossi** costituiscono una spietata magocrazia elitaria. Riconoscibili per le vesti scarlatte intessute di rune dorate, il capo rasato e i complessi tatuaggi arcani incisi sul cranio, considerano la magia non un dono ma un diritto di dominio.
 
-Protetti a ovest dalle sabbie torride del **[[Deserto di Shahir]]** (verso [[Gilderall]] e [[Cazaldoom]]) e a sud dai **[[Monti Sudir]]** (verso [[Dragonhideshield]] e [[Downhill]]), i Maghi Rossi governano un altopiano arido e roccioso dove l'acqua, le coltivazioni e le miniere sono sostenute da incantesimi e schiavitù.
+Protetti a ovest dalle sabbie torride del **[[Deserto di Shamir]]** (verso [[Gilderall]] e [[Cazaldoom]]) e a sud dai **[[Denti del Sud]]** (verso [[Dragonhide]] e [[Tallshield]] e [[Downhill]]), i Maghi Rossi governano un altopiano arido e roccioso dove l'acqua, le coltivazioni e le miniere sono sostenute da incantesimi e schiavitù.
 
 ## Le Enclavi Mercantili-Arcane
 Per procurarsi materie prime, reliquie e componenti rare senza scatenare guerre aperte contro i regni vicini, i Maghi Rossi mantengono **Enclavi commerciali fortificate** nelle principali città di [[Kirin]], inclusa **[[Nova]]**. Sotto protezione diplomatica, vendono pozioni, pergamene e oggetti magici di ottima fattura — spesso a prezzi leggermente inferiori al mercato — raccogliendo nel frattempo informazioni, debitori e manufatti antichi.
@@ -13031,7 +13033,7 @@ Per procurarsi materie prime, reliquie e componenti rare senza scatenare guerre 
 ## Gerarchia Interna
 *   **Gli Otto Zulkir:** Gli otto arcimaghi più potenti di Shar, ciascuno a capo di una delle otto scuole di magia (*Abiurazione, Ammaliamento, Divinazione, Evocazione, Illusione, Invocazione, Necromanzia, Trasmutazione*).
 *   **I Tharchion:** Governatori civili e militari delle province attorno alle [[Cime di Shar]], subordinati agli Zulkir.
-*   **Maghi dell'Enclave & Apprendisti:** Agenti diplomatici, mercanti arcani e incantatori incaricati di gestire gli affari esteri e le spedizioni nel [[Deserto di Shahir]].
+*   **Maghi dell'Enclave & Apprendisti:** Agenti diplomatici, mercanti arcani e incantatori incaricati di gestire gli affari esteri e le spedizioni nel [[Deserto di Shamir]].
 
 ---
 

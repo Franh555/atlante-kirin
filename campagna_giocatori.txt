@@ -11598,91 +11598,91 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Agath.md
 --------------------------------------------------------------------------------
 # Fiume Agath
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del continente occidentale ([[Mohad]] — tra [[Rishtar]] e [[Xile]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Agron.md
 --------------------------------------------------------------------------------
 # Fiume Agron
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Asha.md
 --------------------------------------------------------------------------------
 # Fiume Asha
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Destjeyek.md
 --------------------------------------------------------------------------------
 # Fiume Destjeyek
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del sud-est del continente orientale ([[Rish]] — attraversa [[Liphia]], [[Lithia]] e [[Pursh]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\fiume di Tean.md
 --------------------------------------------------------------------------------
 # fiume di Tean
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del continente orientale ([[Lamb]] — nelle terre di [[Scorfca]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Idra.md
 --------------------------------------------------------------------------------
 # Fiume Idra
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del continente orientale ([[Lamb]] — nelle terre di [[Scorfca]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Ien.md
 --------------------------------------------------------------------------------
 # Fiume Ien
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Miren.md
 --------------------------------------------------------------------------------
 # Fiume Miren
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del nord-ovest del continente orientale ([[Lamb]] — nella penisola di [[Upporon]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Fiume Wes.md
 --------------------------------------------------------------------------------
 # Fiume Wes
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Gadjeskey.md
 --------------------------------------------------------------------------------
 # Gadjeskey
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua del continente orientale ([[Tarh]] / [[Rish]] — scorre dal [[Perumer]] attraversando [[Lotha]] fino a sfociare in [[Pember]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Fiumi\Xiem.md
 --------------------------------------------------------------------------------
 # Xiem
 
-Importante corso d''acqua di [[Kirin]], arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
+Importante corso d''acqua della penisola sud-occidentale ([[Baldur]]), arteria vitale per il commercio fluviale, l''agricoltura e il collegamento tra le citta dell''entroterra e i mari.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Bosco di Arian.md
 --------------------------------------------------------------------------------
 # Bosco di Arian
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del continente occidentale ([[Mohad]] — nella repubblica di [[Feranirak]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Bosco di Lek.md
 --------------------------------------------------------------------------------
 # Bosco di Lek
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del continente occidentale ([[Mohad]] — nelle terre di [[Rishtar]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta dei Giganti.md
@@ -11710,63 +11710,63 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\foresta di Anda
 --------------------------------------------------------------------------------
 # foresta di Andak
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del nord-est del continente occidentale ([[Mohad]] — al confine tra [[Koler]] e [[Zuk]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Erendil.md
 --------------------------------------------------------------------------------
 # Foresta di Erendil
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Futir.md
 --------------------------------------------------------------------------------
 # Foresta di Futir
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del continente occidentale ([[Mohad]] — nella repubblica di [[Feranirak]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Hem.md
 --------------------------------------------------------------------------------
 # Foresta di Hem
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del sud-est del continente orientale ([[Rish]] — nella regione di [[Pursh]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Kail.md
 --------------------------------------------------------------------------------
 # Foresta di Kail
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del nord del continente orientale ([[Tarh]] — nella regione di [[Descoram]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Katan.md
 --------------------------------------------------------------------------------
 # Foresta di Katan
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del continente occidentale ([[Mohad]] — nelle terre di [[Rishtar]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Milo.md
 --------------------------------------------------------------------------------
 # Foresta di Milo
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del continente occidentale ([[Vishar]] — cuore della nazione druidica di [[Milo]], attorno a [[Kolam]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Oriam.md
 --------------------------------------------------------------------------------
 # Foresta di Oriam
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva dell'estremo nord-est del continente orientale ([[Tarh]] — nelle terre druidiche di [[Nushafar]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta di Oscan.md
 --------------------------------------------------------------------------------
 # Foresta di Oscan
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del nord del continente orientale ([[Tarh]] — nella regione di [[Descoram]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foresta Nera.md
@@ -11792,98 +11792,98 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Foreste\Foreste del let
 --------------------------------------------------------------------------------
 # Foreste del letto dei re
 
-Antica regione boschiva di [[Kirin]], dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
+Antica regione boschiva del nord-ovest del continente orientale ([[Lamb]] — lungo la costa occidentale di [[Reckcha]]), dimora di spiriti naturali venerati dai [[Circoli Druidici]], fauna selvatica e varchi sottili verso il [[Feywild]] ([[Keleisar]]).
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Dam.md
 --------------------------------------------------------------------------------
 # Dam
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre dell'estremo nord-est del continente orientale ([[Tarh]] — nelle terre druidiche di [[Nushafar]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Bagi.md
 --------------------------------------------------------------------------------
 # Lago Bagi
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del continente occidentale ([[Mohad]] — nel regno di [[Xile]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago di Logarath.md
 --------------------------------------------------------------------------------
 # Lago di Logarath
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud del continente occidentale ([[Vishar]] — nella teocrazia di [[Waganà]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Fan.md
 --------------------------------------------------------------------------------
 # Lago Fan
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud del continente occidentale ([[Vishar]] — nella teocrazia di [[Waganà]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Hen.md
 --------------------------------------------------------------------------------
 # Lago Hen
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del continente occidentale ([[Mohad]] — nel regno di [[Xile]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Karak.md
 --------------------------------------------------------------------------------
 # Lago Karak
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del continente occidentale ([[Mohad]] — nella nazione zooriade di [[Rishtar]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Olmh.md
 --------------------------------------------------------------------------------
 # Lago Olmh
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud-est del continente orientale ([[Rish]] — nella regione di [[Lotha]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Persh.md
 --------------------------------------------------------------------------------
 # Lago Persh
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud-est del continente orientale ([[Rish]] — nella regione di [[Liphia]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Rath.md
 --------------------------------------------------------------------------------
 # Lago Rath
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del continente occidentale ([[Mohad]] — nella nazione zooriade di [[Rishtar]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Rin.md
 --------------------------------------------------------------------------------
 # Lago Rin
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud-est del continente orientale ([[Rish]] — nelle terre fredde di [[Pursh]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Rombul.md
 --------------------------------------------------------------------------------
 # Lago Rombul
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud del continente occidentale ([[Vishar]] — nella teocrazia di [[Waganà]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Sorm.md
 --------------------------------------------------------------------------------
 # Lago Sorm
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud-est del continente orientale ([[Rish]] — nelle terre fredde di [[Pursh]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Laghi\Lago Xin.md
 --------------------------------------------------------------------------------
 # Lago Xin
 
-Bacino lacustre di [[Kirin]], noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
+Bacino lacustre del sud del continente occidentale ([[Vishar]] — nella teocrazia di [[Waganà]]), noto per le sue acque peschose, gli insediamenti rivieraschi e le antiche leggende legate agli spiriti di [[Ürut]] e [[Pan]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Mari\Bocca dei Kirindei.md
@@ -11948,21 +11948,21 @@ FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Paludi\Palude di Amit.m
 --------------------------------------------------------------------------------
 # Palude di Amit
 
-Regione acquitrinosa e nebbiosa di [[Kirin]], difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
+Regione acquitrinosa e nebbiosa dell'estremo sud-est del continente orientale ([[Rish]] — nelle terre meridionali di [[Pursh]]), difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Paludi\Paludi di Agaron.md
 --------------------------------------------------------------------------------
 # Paludi di Agaron
 
-Regione acquitrinosa e nebbiosa di [[Kirin]], difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
+Regione acquitrinosa e nebbiosa del sud del continente occidentale ([[Vishar]] — nella regione di [[Waganà]]), difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Composizione geografica\Paludi\Pianura paludosa di Them.md
 --------------------------------------------------------------------------------
 # Pianura paludosa di Them
 
-Regione acquitrinosa e nebbiosa di [[Kirin]], difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
+Regione acquitrinosa e nebbiosa del sud-est del continente orientale ([[Rish]] — nella regione di [[Lithia]]), difficile da attraversare e abitata da creature anfibie, erboristi alchimisti e antiche rovine sommerse.
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Antichi Cantieri Doran.md

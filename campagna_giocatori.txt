@@ -7933,6 +7933,10 @@ L'**Uramana** è la montagna più alta dell'intero pianeta **[[Kirin]]**, un tit
 
 Fin dall'epoca antica funge da spartiacque climatico e culturale per i popoli del continente occidentale, con passi montani impervi battuti da bufere perenni e versanti ricchi di giacimenti minerari e vene cristalline.
 
+## Le Capitali Gemelle sui Valichi
+* **[[Akamarest]] (Versante di [[Ea]]):** Capitale elfica governata da [[Re Besir]], presidiata dal [[Passamonte]] [[Frerien Ghildoril]] a controllo dei valichi orientali e degli accessi verso l'[[Underdark]].
+* **[[Akamarost]] (Versante di [[Ada]]):** Città gemella sul versante occidentale governata da [[Kevren]], amministrata dal [[Passamonte]] [[Areland Gherendil]] come snodo carovaniero verso [[Milo]].
+
 ## Le Profondità dell'[[Underdark]] e [[Arborea]]
 * **Risonanza con [[Arborea]]:** La massa rocciosa ciclopica dell'Uramana è uno dei principali punti di contatto materiale con **[[Arborea]]** (il Piano Elementale della Terra), attirando elementali della terra, [[Xorn]] e creature delle profondità.
 * **La Capitale [[Dunadrar]]:** Nelle viscere più profonde sotto il massiccio si estende l'**[[Underdark]]** del vecchio continente, dove sorge la grande capitale [[Drow]] di **[[Dunadrar]]**, protetta da chilometri di roccia viva.

@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 12:44
+Aggiornato al: 2026-12-08 13:09
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -10415,22 +10415,53 @@ FILE: Piani\Piani di mezzo\Mondo\Paesi\Ferian.md
 
 > [!infobox] Scheda Luogo
 > - **Nazione:** `= this.nazione`
-> - **Ex Amministratrice:** `= this.amministratore`
+> - **Governo:** `= this.amministratore`
 > - **Base Operativa:** [[Laughing Cyclops]]
 > - **Stato attuale:** `= this.stato`
 
-## Panoramica e Atmosfera
-Cittadina boschiva incastonata nel cuore della [[Foresta Nera]] (all'interno della conca delle [[Mura di Beren]]), circondata da alte palizzate di tronchi scuri e torri d'avvistamento contro i predatori della selva e i branchi di [[Megafauna Glaciale e Mammut]]. Fino a tempi recenti era amministrata dalla raffinata nobildonna **[[Lady Ciri]]** (in realtà un **Drago Rosa Antico** sotto copertura) e ospita la celebre taverna ambulante **[[Laughing Cyclops]]**.
+## Mappa Interattiva di Ferian
+```leaflet
+id: Ferian_City_Map
+image: [[ferian (1).png]]
+bounds: [[0,0], [4186, 4007]]
+height: 650px
+width: 95%
+lat: 2093
+long: 2003
+minZoom: -3
+maxZoom: 1
+defaultZoom: -2
+zoomDelta: 0.5
+unit: m
+scale: 0.25
+recenter: false
+darkmode: false
+marker: default, 2093, 2003, [[Laughing Cyclops]] — Cuore Civico & Bastione
+marker: default, 2250, 2150, [[Palazzo di Lady Ciri]] (Ex Residenza & Caveau)
+marker: default, 1950, 1850, Quartieri dei Profughi & Nuova Cinta Muraria
+marker: default, 2100, 1750, Caserma della Milizia Cittadina (Odgal, Elara & Barrack)
+marker: default, 1900, 2150, Consorzio Artigiani & Fucine (Azzumir, Arold & Workshop)
+marker: default, 2200, 1850, Spezieria Pubblica & Infermeria (Marigold, Aquina & Hazel)
+marker: default, 2050, 2250, Biblioteca & Archivio Civico (Giovanna Narci & Paola)
+```
 
-## Luoghi Principali
-* **Il [[Laughing Cyclops]]:** La locanda-bastione gestita dagli avventurieri, punto di ritrovo della cittadinanza e fulcro delle difese locali.
+## Panoramica e Atmosfera
+Nata come un piccolo borgo boschivo nel cuore della [[Foresta Nera]] (all'interno della conca delle [[Mura di Beren]]), **[[Ferian]]** è cresciuta fino a diventare una **cittadina fortificata** grazie all'arrivo degli avventurieri del **[[Laughing Cyclops]]**. Dopo aver debellato la piaga della [[Licantropia]], gli eroi hanno accolto ondate di profughi dalle terre circostanti e finanziato l'erezione di una **nuova cinta muraria** con torri d'avvistamento contro i predatori della selva e i branchi di [[Megafauna Glaciale e Mammut]].
+
+Fino a tempi recenti era amministrata dalla raffinata nobildonna **[[Lady Ciri]]** (in realtà un **Drago Rosa Antico** sotto copertura); oggi la sicurezza, l'artigianato e la vita civile ruotano attorno alle istituzioni nate dal **[[Laughing Cyclops]]**.
+
+## Luoghi Principali & Istituzioni Cittadine
+* **Il [[Laughing Cyclops]]:** La locanda-bastione gestita dagli avventurieri, divenuta l'agorà sociale, il centro di coordinamento e il fulcro delle difese di [[Ferian]].
+* **La Milizia Cittadina (Barrack & Training Area):** I 20 difensori addestrati da **Odgal** ed **Elara** non sono più semplici guardie private della taverna, ma costituiscono la **guardia ufficiale di [[Ferian]]**, pattugliando le nuove mura (*Reed, Tilda, Brennan*), gestendo i sistemi d'allarme alle porte (*Tobias*) e vigilando sui flussi dei profughi (*Mila*).
+* **Il Consorzio degli Artigiani & Fucine (Workshop & Smithy):** Guidato da **Azzumir**, **Ivo Goreta** e **Arold Dolmen**, rifornisce la città di opere in legno e pietra, inferriate, meccanismi per i cancelli e armi per la milizia.
+* **La Spezieria Pubblica & Infermeria (Garden & Greenhouse):** Gestita da **Marigold**, **Aquina** e **Hazel**, cura i feriti, assiste i profughi e monitora la salute della popolazione.
+* **La Biblioteca & Archivio Civico (Library, Archive & Scriptorium):** **Giovanna Narci**, **Paola** e **Frelcorth Freethorne** hanno ricostruito la memoria scritta della città dopo l'incendio della vecchia biblioteca, custodendo mappe e registri civili.
 * **Il Palazzo di [[Lady Ciri]]:** Residenza signorile al centro dell'abitato, sventrata durante lo scontro che ha rivelato la vera forma draconica di Ciri; nei suoi sotterranei cela un caveau protetto da trappole arcane.
-* **La Piazza Centrale:** Teatro della morte del Drago Rosa per mano del falso Re [[Kai]] (posseduto da Aelian [[Garember]]).
 
 ## Eventi nella Campagna (5128 – 5129 C.D.)
-* **La Piaga della Licantropia (5128 C.D.):** Afflitta da una grave epidemia di [[Licantropia]], la cittadina fu salvata dall'intervento dei fondatori del [[Laughing Cyclops]] ([[Ghelea Windweaver]], [[Yurosel]] e [[Nicola]]).
+* **La Piaga della Licantropia & la Rinascita (5128 C.D.):** Afflitta da una grave epidemia di [[Licantropia]], la cittadina fu salvata dall'intervento dei fondatori del [[Laughing Cyclops]] ([[Ghelea Windweaver]], [[Yurosel]] e [[Nicola]]). Da quel momento l'arrivo dei profughi e la costruzione delle mura hanno trasformato il villaggio in un centro fortificato.
 * **Il Rifugio di [[Kai]] (45 Uton – 37 Krisa 5129):** Qui venne inviato al sicuro il clone [[Kai]] sotto la tutela di [[Lady Ciri]] e la sorveglianza degli uomini di [[Garion]] (tra cui [[Franh]]).
-* **La Caduta di Lady Ciri e l'Ultimatum (37 – 40 Krisa 5129):** Riformatosi accanto all'urna-filatterio di [[Karion il folle]], Aelian [[Garember]] ha ucciso [[Lady Ciri]] possedendo il corpo di [[Kai]], lasciando la popolazione in preda al panico proprio mentre scade l'ultimatum di 3 giorni della draghessa nera [[Beriasil]].
+* **La Caduta di Lady Ciri e l'Ultimatum (37 – 40 Krisa 5129):** Riformatosi accanto all'urna-filatterio di [[Karion il folle]], Aelian [[Garember]] ha ucciso [[Lady Ciri]] possedendo il corpo di [[Kai]], lasciando la popolazione sotto la guida della milizia del [[Laughing Cyclops]] proprio mentre scade l'ultimatum della draghessa nera [[Beriasil]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Paesi\Flein.md

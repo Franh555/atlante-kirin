@@ -12228,6 +12228,24 @@ Ridente taverna che si è stabilita a [[Ferian]], amministrata e usata come bast
   * **Rico** invece ha un carattere più forte ed esplosivo; certe volte manca di acume ma ci pensa suo fratello a compensare le sue mancanze, ma sicuramente non gli manca la manodopera e la decisione quando necessario.
   * Entrambi hanno i capelli neri e gli occhi verdi e il taglio del viso, se osservato con attenzione, sembra lo stesso ma sono comunque difficili da associare.
 
+## 🌟 Strutture Speciali di Livello 17 (Nuovo Tier — 4 Soci)
+
+### Sanctum (Nico)
+* **Hilolf Tamber:** Umano, ~70 anni, chierico di [[Veshna]]; porta gli occhiali e la barba, ha dedicato l'intera vita alla fede.
+* **Oscar Goldlock:** Umano, 35 anni, pelle olivastra, chierico di [[Hamun]]; conosce a memoria tutta la storia di [[Ferian]] e fa la guida turistica part-time.
+* **Miretta Hensen:** Umana, 41 anni, muscolosa (*"il mio corpo è un tempio"*), chierica di [[Zet]] addestrata all'uso delle armi.
+* **Aldrede Freethorne:** Umana, 27 anni *(parente di Frelcorth Freethorne dello Scriptorium)*, chierica di [[Bove]]; nutre un profondo odio per i [[Draghi]] dopo che suo fratello è stato ucciso da uno di loro.
+
+### War Room (Matte)
+* **Kaelen Voss:** Umano sulla cinquantina, robusto e segnato dalle battaglie, capelli grigi, barba corta, vistosa cicatrice sulla guancia sinistra e occhi freddi; indossa abiti militari pratici e un'armatura consumata. Serio, disciplinato e pragmatico, di poche parole, odia l'improvvisazione e pianifica ogni scenario. Ha servito 30 anni nell'esercito di un regno caduto (12 come stratega militare) e da 3 anni opera come consulente indipendente.
+* **Lysandra Valemont:** Nana sulla quarantina, atletica, capelli castano ramato, occhi grigi, abiti militari blu scuro. Leader determinata, intelligente, severa ma giusta, molto attenta alla sicurezza dei suoi uomini. Dopo 22 anni negli eserciti dei regni umani (lasciati dopo essersi rifiutata di eseguire un ordine suicida per i suoi soldati) e 6 anni da consulente, presta servizio nel Bastione da 2 anni.
+
+### Shipbuilder's Guild — Airship & Mezzi Terrestri (Giulia)
+* **Bramwell "Scintilla" Ramalunga:** Nano delle colline, 118 anni, capelli fulvi bruciacchiati sulle punte, grembiule di cuoio ignifugo pieno di regoli calcolatori e bussole arcane. Genio della propulsione e della carpenteria leggera formatosi ai [[Cantieri Doghram]] e raccomandato direttamente da **Azzumir**; collabora con **Frorian Kaleci** (*Arcane Study*) per le rune di galleggiamento e con **Ivo Goreta** (*Workshop*) per chiglie volanti e telai terrestri.
+
+### Demiplane (Ali)
+* **Camera Extradimensionale Privata (`12x12x12 m`):** Porta runica segreta incisa nel bastione da **Vicril Gahalandel** e **Frorian Kaleci**; offre un rifugio inviolabile per oggetti preziosi e riposi lunghi rigeneranti (**+85 PF temporanei** al liv. 17) senza bisogno di personale esterno.
+
 ## Ruolo Istituzionale a [[Ferian]]
 * **Da Taverna a Cuore della Città:** Con la risoluzione della piaga della [[Licantropia]], l'accoglienza dei profughi e la costruzione delle **nuove mura cittadine**, lo staff del [[Laughing Cyclops]] costituisce oggi l'ossatura civile e militare di [[Ferian]]: i 20 difensori della **Barrack** (*Odgal, Elara* e compagni) fungono da **Milizia Cittadina ufficiale**, il **Workshop/Smithy** gestisce le opere fabbrili e murarie, mentre **Garden/Greenhouse** e **Library/Archive** operano come spezieria pubblica e archivio civico.
 
@@ -12254,10 +12272,10 @@ Ridente taverna che si è stabilita a [[Ferian]], amministrata e usata come bast
   * **Ricerche & Contatti:** *Teleportation Room* collegata a **[[Isaac Asmond]]** (*ISAAAC*); *Pub* e *Library* impegnati a indagare su **dove e quanti non-morti ci sono** e sulle **creature non-morte**.
 
 ### 2. Ripartizione Stanze Bastione per Giocatore (Totale: 628)
-* **Nico:** Stanza (4), Workshop (16), Arcane Study (16), Trophy Room (16), Sacristy (16), Archive (16).
-* **Matte:** Stanza (4), Storehouse (16), Barrack 24h (36), Stable (16), Greenhouse (16), Menagerie (36).
-* **Giulia:** Stanza (4), Garden (36), Armory (16), Scriptorium (16), Teleportation Room (16), Pub (16).
-* **Ali:** Stanza (4), Smithy (16), Library (16), Stable (16), Training Area (36), Museum (16).
+* **Nico:** Stanza (4), Workshop (16), Arcane Study (16), Trophy Room (16), Sacristy (16), Archive (16), **Sanctum (Liv. 17)**.
+* **Matte:** Stanza (4), Storehouse (16), Barrack 24h (36), Stable (16), Greenhouse (16), Menagerie (36), **War Room (Liv. 17)**.
+* **Giulia:** Stanza (4), Garden (36), Armory (16), Scriptorium (16), Teleportation Room (16), Pub (16), **Shipbuilder's Guild [Airship/Terra] (Liv. 17)**.
+* **Ali:** Stanza (4), Smithy (16), Library (16), Stable (16), Training Area (36), Museum (16), **Demiplane (Liv. 17)**.
 * **Spazi Comuni:** Kitchen (16), Dining Room (84 — **37 posti**), Stanze Grandi (80), Stanze Piccole (28), Storage (4).
 
 ### 3. Listino Prezzi & Menu Speciale del *Laughing Cyclops*

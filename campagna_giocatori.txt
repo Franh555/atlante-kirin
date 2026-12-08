@@ -1,6 +1,6 @@
 ================================================================================
 COMPENDIO GIOCATORI: COSMOLOGIA DI KIRIN (SENZA SPOILER DM)
-Aggiornato al: 2026-12-08 11:06
+Aggiornato al: 2026-12-08 11:09
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -9050,105 +9050,14 @@ Complessi blindati ad alta sicurezza finanziati dal governo nanico per la ricerc
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Laughing Cyclops.md
 --------------------------------------------------------------------------------
-Ridente taverna che si è stabilita a [[Ferian]], amministrata e usata come bastione e proprietà immobiliare degli avventurieri (ex [[Ghelea Windweaver]], [[Yurosel]]), [[Sariel]] e [[Morthor Akmir]], [[Indril Frevial]], [[Zagresh]].
+# 🍺 The Laughing Cyclops (Taverna & Bastione)
 
-Pub (Tavern):
- 1. Glenn, Orco, skilled, un pezzo di pane, calmo e riflessivo (fratello adottivo di Conrad che è morto)
- 2. Coramin, Halfling, Tournamnet organizer; carismatico, e sociale, il volto della ex gaming hall
- 3. Sofia, giovane umana di Aguero che lavora in cucina e aiuta in sala della taverna
- 4. Lyra, half elf, Game runner, La sua eredità elfica le dà una calma inquietante e sensi affinati, perfetti per individuare chi bara. È professionale e distaccata, gestiva il tavolo delle scommesse più alte, adesso la faccia della taverna dietro il bancone con alcolici pregiati e una compagnia intrattenente per quanto monotona.
-
-Workshop: 
- 1. Ivo Goreta, 56 anni, capelli castani, barba, occhi castani, un armadio, pezzo di pane, il suo negozio di artigianato è andato a fuoco
- 2. Fabrice Balzar, 28 anni, carnagione olivastra, capelli castani, occhi verdi, ha deciso di rimanere a Ferian dopo che mentre visitava sua zia ci sono stati i problemi con la licantropia e, per non lasciarla da sola, ha deciso di trovarsi un lavoro e rimanere con lei
- 3. Armin, umano, 19 anni: Ignorato sin dalla nascita dai genitori in favore del fratello più grande e preso in giro dai suoi coetanei, si interessa nella creazione di vari tipi di gadget. A diciott'anni viene buttato fuori casa dai genitori. Personalità Dr. Heinz Doofenshmirtz
- 4. Erwin, umano, 21 anni: orfano, ha fissuto per le strade, ha iniziato a creare roba per cercare di aiutarsi per un deficit muscolare che gli rende difficile camminare. Personalità Viktor Arcane Season 1
- 5. Azzumir, nano, 130 anni : inventore che ha lavorato ai cantieri Doghram, ha deciso di andarsene dopo la morte di sua moglie e di sua figlia. Persona pacata, calma, introversa, che tiene al prossimo, molto genitoriale
-	 Letherworker's tools, Glassblower's tools, Painter's tools, Tinker's tools, Weaver's tools, Woodcarver's tools, Jeweler's tools, Carpenter's tools, Mason's tools
-
-Sacristy: 
- Erika Ossler, umana, carnagione chiara, capelli biondi, occhi azzurri, 36 anni, seguace di Hamun    
- 
-Arcane study : 
- Frorian Kaleci, umano, 24 anni, tratti Indiani, Iperfissato con la magia
-
-Storehouse: 
- Silas (halfling) nel suo ordine ci capisce solo lui e ogni tanto trova offerte quanto..... interessanti ma non si può dire non siano vantaggiose
-
-Stable: 
- Mallow (human) Ha una mano a cui manca un dito, se le chiedi cosa è successo avrà sempre una storia più avventurosa di quella precedente, sempre vestita con un grembuile reimpito di attrezzi e una corporatura che nulla ha da invidiare a quella di un orca
-
- Liam Lindle: Un ex mercenario ritornato a Ferian per disservizio in seguito a molti commenti inopportuni su alcuni suoi compagni d'arme che avevano origine o provenivano dal [[Rish]]
-  
-Trophyroom:
- Kaida, mezz'orca, 42 anni: inventrice che ha fatto un po' di lavori qua e la che voleva cercare qualcosa di nuovo. Personalità caotica, estroversa, protettiva, determitata
-
-Armory:
- Froizkhi : Goliath particolarmente alto e possente può sembrare spaventoso ma in realtà è molto gentile. è particolarmente perfettino infatti ha la tendenza a riordinare la sua zona di competenza in maniera minuziosa anche se non con poca difficoltà data la sua stazza.
-
-Garden:
- 1. Aquina (nymira è morta): Due genasi dell'acqua gemelle con la passione per la botanica, incontrate nella nazione di kola sono state soccorse dai nostri prodi avventurieri e una volta venute a sapere dell'apertura della taverna si sono offerte di prendersi cura del loro giardino, sono molto gentili di parvenza innocente e tengono particolarmente a ciò che fanno tanto da risultare scurrili nei confronti di coloro che rovinano il loro giardino 
- 2. Hazel è una iniziata druida della cittadina di Ferian con una grande passione per le piante, dall'arrivo della taverna in città si è sempre prodigata a dare una mano a Aquina per non farla sentire sola e mantenere fiorente il giardino, è decisamente solare e disponibile con molta cura per i dettagli ed una conoscenza quasi enciclopedica.
-
-Greenhouse:
- Marigold (human) una donna di mezza età la cui passione più grande sono le piante di qualsiasi tipo, specialmente quelle esotiche di cui conosce le caratteristiche più strane. Tratta gli altri membri della taverna come dei figli e va molto d'accordo con Kaida con la quale supervisiona il benessere generale
-
-Sciptorium: 
- Frelcorth Freethorne : 60 anni originario della nazione di Scorfca ha sempre dedicato la sua vita al comprendere la storia ed i segreti che si celano dietro di essa specializzandosi in particolare nella storia umana, è stato maestro per diversi anni guidando le giovani menti verso la retta via ed una maggiore comprensione del mondo che li circonda , di carattere si mostra spesso paziente  e pacato, ma per chi distrugge la storia non dimostra alcuna pietà. Si ritrova nelle zone della taverna perchè adesso ha scelto di andare in pensione e godersi la vita in tranquillità ritrovando nella taverna una possibilità di pace con i suoi spazi ma continui stimoli per mantenersi attivo.
-
-Teleport room: 
- Vicril Gahalandel: Originario della famiglia nobile dei Gahalandel è stato istruito con una educazione ferrea dalla famiglia , nato e riconosciuto a seguito di un matrimonio combinato di moglie umana per il mantenimento di buoni rapporti tra le famiglie nobili Shou di Han e Gahalandel di Gahamut, possiede ottime basi sull'arte di teletrasporto tramandata dalla famiglia paterna , rimasto nel vecchio continente fino al compimento dei 40 anni ha scelto di abbandonare la casata paterna per spostarsi in quella materna a seguito di alcuni scandali non trapelati della famiglia riguardo all'abbandono di alcuni neonati mezz'elfi nati da concubine . La sua morale l'ha portato ad andarsene sentendosi toccato da ciò essendo anche lui un mezz'elfo ed anche l'unico riconosciuto e non marchiato come i suoi fratellastri. Ad oggi si trova a Ferian per ordine della famiglia per mantenere dei buoni rapporti con la [[Sacra rota]]
-
-Barrak:
-	 Lady Ciri, Nobile donna amministratrice di [[Ferian]], alleata del [[Laughing Cyclops]], legata a [[Kai]] e in contatto con la rete di spie di [[Garion]]
-    Bastion Defenders:
-	    1. Odgal (orco) scappato dalle nazioni orchesche in gioventù con la famiglia ha trovato rifugio nelle terre umane, porta con sé uno scudo appartenuto al nonno che ha combattuto nella resistenza contro i nani 
-	    2. Elara (mezz'elfa) sempre con qualche arma nascosta tra le vesti o l'armatura, è lei che tiene in riga il gruppo e si assicura che tutti siano al sicuro, in qualche modo sa sempre le posizioni almeno approssimative degli altri membri dello staff 
-	    3. Bram (human) Ama bere e le belle ragazze, l'unica che lo tiene sotto controllo e gli dà una tirata d'orecchio se necessario è Elara mentre Odgal la appoggia e Pip al contrario lo incoraggia. Nonostante tutto farebbe di tutto per i suoi compagni 
-	    4. Pip (human) il più giovane del gruppo, reclutato da poco ha preso Odgal come punto di riferimento, ha ancora la spavalderia della gioventù
-	    5. Roscoe (halfling) Il "gossip" del gruppo, se c'è una notizia nuova in paese è il primo a saperla grazie al suo carisma 
-	    6. Karys (human) Una veterana di Kingthrone che si è ritirata nel suo paese d'origine per tranquillità (ahahaha licantropia) e che ha trovato un nuovo purpose nel difendere la taverna
-	    7. Flinn (human) la sua esperienza di difesa viene dalla srada, dove ha trascorso la maggior parte della sua infanzia. dopo aver viaggiato a lungo si è stabilito a [[Ferian]] e ha deciso di rimanere per difendere quella che è presto diventata la sua taverna preferita
-	    8. Monroe (human) compagno di Flinn nelle sue avventure
-	    9.  Mila (Umana) Una ex cartografa militare che ha sviluppato un'attenzione per i dettagli. Nota sempre se un barile è stato spostato a malapena o se un cliente ha un pugnale mal celato.
-	    10. Tobias (Halfling) Un tipo di poche parole e dai movimenti quasi invisibili. Ha l'idea di costruire trappole non letali e sistemi di allarme per la taverna.
-	    11. Gideon (Umano) Un uomo di mezza età con una barba sale e pepe e un passato da cuoco da campo. Si è unito alla compagnia per unire la sua passione per la cucina a quella per le armi in un ambiente più tranquillo rispetto all'esercito.
-	    12. Tilda (Umana) Cresciuta nei boschi intorno a Ferian, li conosce come le proprie tasche. Ha una vista prodigiosa e si posiziona sempre nei punti più alti della taverna per fare la guardia.
-	    13. Vesper (They/them) mezz'elf* Gestisce i turni di guardia notturni, patit* di carte con una particolare passione per le scommesse, viene tenut* sotto controllo da Corin, un suo compagno da molto tempo.
-	    14. Corin Hafling ha lavorato per anni come guardia alle carovane che passano per andare alla capitale insieme a Vesper, finché non ha trovato l'amore e messo su famiglia a Ferian 
-	    15. Axel umano Un ex fabbro con una passione particolare per le armi, addetto alla manutenzione delle armature del gruppo e gira sempre con un pesante martello da forgia alla cintura. 
-	    16. Tilly Halfling La guaritrice da campo del gruppo, energica e solare, va d'accordo con i più giovani della compagnia 
-	    17. Rowan umano Un bravissimo arciere con una particolare passione per la caccia, Detesta il disordine e le liti non necessarie. 
-	    18. Reed mezz'elfa incredibilmente veloce; Lavora in simbiosi con Elara. Avendo Elara la mappa mentale di dove sono tutti, usa Reed come "staffetta" per inviare rinforzi immediati dove serve o per coprire i punti ciechi. 
-	    19. Anna umana Una "barda" con poco talento che tuttavia mostra un'ottima disciplina e capacità di seguire ordini, quando la sua carriera da barda non è decollata ha deciso di arruolarsi nella guardia cittadina di Ferian 
-	    20. Brennan Halfling Un ex addestratore di furetti e falchi da caccia. Passa molto tempo sui tetti e sulle travi insieme a Elara
-
-Smithy:
-	Arold Dolmen: Un uomo semplice ma fortemente depresso dalla vita in seguito che sua moglie che venne presa tra le prime dalla licantropia divorando i suoi due figli davanti a lui impotente, adesso mantiene la sua mansione ma ormai ha più rapporti con l'alcohol che con le persone.
-	Rita Wincester: Una vecchia donna amante delle ricchezze, gioielli e gingilli scintillanti, si approfittava del fatto che non si trasformasse durante la maledizione per poter andare a rubare nelle case dei poveri disgraziati che si trasformavano. 
-
-Library:
-  Giovanna Narci: Ex libraia di Ferian che ha ritrovato finalmente un posto da dove ricominciare a mantenere e curare i suoi libri dopo che la ex biblioteca cittadina venne completamente bruciata, è una donna dai sani principi e da forti opinioni da alcuni ritenute controverse.
-
-Training Area:
-	    1. Odgal (orco) scappato dalle nazioni orchesche in gioventù con la famiglia ha trovato rifugio nelle terre umane, porta con sé uno scudo appartenuto al nonno che ha combattuto nella resistenza contro i nani 
-	    2. Elara (mezz'elfa) sempre con qualche arma nascosta tra le vesti o l'armatura, è lei che tiene in riga il gruppo e si assicura che tutti siano al sicuro, in qualche modo sa sempre le posizioni almeno approssimative degli altri membri dello staff 
-	    3. Bram (human) Ama bere e le belle ragazze, l'unica che lo tiene sotto controllo e gli dà una tirata d'orecchio se necessario è Elara mentre Odgal la appoggia e Pip al contrario lo incoraggia. Nonostante tutto farebbe di tutto per i suoi compagni 
-	    4. Pip (human) il più giovane del gruppo, reclutato da poco ha preso Odgal come punto di riferimento, ha ancora la spavalderia della gioventù
-
-Archive:
- Paola, 67 anni capelli corti grigi, di Carli, lavorava precedente come curatrice dell'archivio di un'università, si è allontanata dalla vita di città 5 anni fa viaggiando fino a che non si è stanziata a Ferian
-
-Managerie:
- Walter e Rico , due gemelli eterozigoti di 33 anni che sembrano essere tutto tranne che gemelli m uno piccolo e gracile l'altro grande e muscoloso ma una cosa li accomuna, l'amore per gli animali! 
- Entrambi fin da piccoli ne hanno avuto sempre una grande passione anche se uno più spericolato dell'altro.
- Essendo gemelli sono bravi a lavorare in coppia e si compensano a vicenda , uno è più esperto nella teoria e negli animali di piccola taglia mentre l'altro è più deciso  abituato a gestire creature ed animali di taglie più grandi.
- A livello caratteriale Walter è calmo e pacato sa come e dove fare leva per calmare un animale di qualsiasi taglia ma quelli grandi lo terrorizzano quando è da solo  
- Rico invece ha un carattere più forte ed esplosivo certe volte manca di acume ma ci pensa suo  fratello a compensare le sue mancanze ma sicuramente non gli manca la manodopera e la  decisione quando necessario
- Entrambi hanno i capelli neri e gli occhi verdi ed taglio del viso se osservato con attenzione sembra lo stesso ma sono comunque difficili da associare.
-
-Museum:
- Gilbert Goldlocket: Halfling ex avventuriero, nella sua vita precedente alla taverna membro ufficiale della [[Gilda della scaglia d'oro]], ossessionato da storie e leggende che molte volte si inventa lui stesso su manufatti e avventure strabilianti fatte da lui nel tentativo di scovarle e recuperarle per esporle nel suo museo.
+> [!infobox] Scheda Bastione (Regole DMG 2024 — Livello 17+)
+>
+> *   **Tipologia:** Taverna Fortificata & Base Operativa Itinerante/Fissa
+> *   **Livello Party:** 17 (fino a **6 Strutture Speciali** attive)
+> *   **Staff & Custodi:** Igor (cocchiere/custode carrozza aerea & 4 ippogrifi), personale di locanda e rete di contatti di [[Garion]].
+> *   **Collegamenti:** [[Cerchio di Teletrasporto]] collegato direttamente alla cantina di [[Dimora Porian]] a [[Nova]].
 
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Leeky Vial.md

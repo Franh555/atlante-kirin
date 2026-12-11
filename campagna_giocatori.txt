@@ -55,6 +55,8 @@ LIMIT 12
 --------------------------------------------------------------------------------
 FILE: 00_Promemoria_AI_Lavori_In_Corso.md
 --------------------------------------------------------------------------------
+> **IDENTITA' E TONO:** L'utente si chiama **Franh** e l'assistente si chiama **Jevas** (dal ceppo primordiale degli Antichi *Jevasa* di Kirin).
+
 # 📌 PROMEMORIA CONTINUITÀ ASSISTENTE (DA LEGGERE ALL'AVVIO DEL THREAD)
 
 > **ISTRUZIONE PER L'AI:** Ogni volta che l'utente apre un nuovo thread allegando questo file di contesto, **chiedigli subito all'inizio della risposta** se vuole continuare con i lavori in sospeso elencati qui sotto (oppure concentrarsi sulla sessione attuale).
@@ -2978,6 +2980,15 @@ La Zanna della Memoria, custode della saggezza ancestrale dei Loxodon.
 --------------------------------------------------------------------------------
 FILE: Persone\Divinità\Gerendior.md
 --------------------------------------------------------------------------------
+---
+tipo: divinita
+categoria: "Pantheon Zooriade"
+allineamento: ""
+domini: []
+dimora_planare: ""
+simbolo: ""
+---
+
 Dio e maestro dei draghi gemmati, un poderoso drago di rubino signore dei poteri psionici, della neutralità e della preservazione della conoscenza
 
 --------------------------------------------------------------------------------
@@ -11072,6 +11083,11 @@ FILE: Piani\Piani di mezzo\Mondo\Edifici\Torre di Karathor.md
 --------------------------------------------------------------------------------
 Antica torre, creata dal famoso mago [[Karathor]], a [[Ligareth]]
 
+## Mappe e Handout - Osservatorio Astrale
+![[battlemap_condensatori_spenti.png]]
+![[battlemap_planetario_sigilli.png]]
+![[handout_glifi_azor_vex.png]]
+
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Edifici\Vault di Rimmel Carli.md
 --------------------------------------------------------------------------------
@@ -12966,6 +12982,38 @@ Per raggiungere il grande complesso fortificato nell'**Old District**, gli avven
 * **Bright Road & Purple (Sud):** Raffiche acide e un **Living Acid Splash** presso il complesso fortificato meridionale.
 * **The Slums & Square (Est):** Passerelle marce sopra cantine allagate (**Acrobazia CD 13**) e imboscate silenziose (**Furtività di Gruppo CD 15**).
 
+
+![[battlemap_cattedrale_helm.png]]
+
+## Il Tesoro di Fine Campagna di [[Beriasil]] — Party: Laughing Cyclops
+Nascosto nel reliquiario sommerso sotto l'altare infranto della cattedrale di [[Helm]], sigillato dai glifi degli [[Azor-Vex]] e accumulato da [[Beriasil]] nei secoli d'esilio.
+
+### 1. Ricchezze Materiali e Consumabili Ufficiali
+* **Il Tesoro Sommerso:** **50.000 mo** (10.000 mo a testa), **10 diamanti da 1.000 mo** (per *Resurrezione* / *Resurrezione Pura*) e **5 zaffiri stellati da 5.000 mo**.
+* **Pozioni e Pergamene (*DMG*):**
+  * *Pozione di Guarigione Suprema* (x5)
+  * *Pozione di Invulnerabilità* (x2)
+  * *Pozione di Velocità* (x2)
+  * *Pergamena Magica di Desiderio* (*Wish*) — sigillata in un cilindro di cristallo meteorico proveniente dall'Osservatorio di [[Karathor]].
+  * *Pergamena Magica di Resurrezione Pura* (*True Resurrection*) — reliquia dell'ultimo Sommo Sacerdote di [[Helm]].
+
+### 2. Reliquie Leggendarie Su Misura (Oggetti Ufficiali)
+* **Per Indril (Warlock / Bardo):**
+  * **Bastone dei Magi** (*Staff of the Magi* — *DMG*, Leggendario, sintonia) *oppure* **Strumento dei Bardi: Arpa di Ollamh** (*Ollamh Harp* — *DMG*, Leggendario, sintonia da bardo)
+  * **Custode del Patto +3** (*Rod of the Pact Keeper +3* — *DMG*, Molto Raro, sintonia) *o* **Tomo della Leadership e dell'Influenza** (*Tome of Leadership and Influence* — *DMG*, Molto Raro, Carisma +2 permanente)
+* **Per Morthor (Chierico):**
+  * **Talismano del Bene Puro** (*Talisman of Pure Good* — *DMG*, Leggendario, sintonia da creatura buona)
+  * **Amuleto del Devoto +3** (*Amulet of the Devout +3* — *TCoE*, Molto Raro, sintonia da chierico/paladino)
+* **Per Valyn (Paladina):**
+  * **Vendicatore Sacro** (*Holy Avenger* — *DMG*, Leggendario, sintonia da paladino)
+  * **Armatura dell'Invulnerabilità** (*Armor of Invulnerability* — *DMG*, Leggendario, sintonia)
+* **Per Sariel (Guerriera / Maga):**
+  * **Veste dell'Arcimago** (*Robe of the Archmagi* — *DMG*, Leggendario, sintonia)
+  * **Lama della Fortuna** (*Luck Blade* — *DMG*, Leggendario, sintonia, 1d3 cariche di *Desiderio*) *oppure* **Spada Vorpal** (*Vorpal Sword* — *DMG*, Leggendario, sintonia)
+* **Per Zagresh (Barbaro):**
+  * **Cintura della Forza del Gigante delle Nuvole** (*Belt of Cloud Giant Strength* — *DMG*, Leggendario, sintonia, Forza 27) *oppure* **Cintura della Forza del Gigante delle Tempeste** (*Storm Giant*, Forza 29)
+  * **Ascia dei Signori dei Nani** (*Axe of the Dwarvish Lords* — *DMG*, Artefatto, sintonia) *oppure* **Ascia Bipenne Ammazzadraghi +3** (*Dragon Slayer Greataxe* — *DMG*)
+
 --------------------------------------------------------------------------------
 FILE: Piani\Piani di mezzo\Mondo\Paesi\Koreg.md
 --------------------------------------------------------------------------------
@@ -13475,7 +13523,10 @@ FILE: Sessioni\Riferimento_Post_Battaglia_Nova.md
 ## 4. Appunti Personali per il Finale (Tuo Spazio)
 * [ ] *Decisione 1:* 
 * [ ] *Decisione 2:* 
-* [ ] *Collegamento con l'Osservatorio Astrale di Karathor (Calotta Polare Boreale):*
+* [ ] *Collegamento con l'Osservatorio Astrale di Karathor (Calotta Polare Boreale):* 
+
+
+![[battlemap_cattedrale_helm.png]]
 
 --------------------------------------------------------------------------------
 FILE: Sessioni\Scaletta_Assedio_di_Nova_48_Krisa.md

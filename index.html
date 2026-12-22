@@ -357,9 +357,17 @@ const BASTION_ROOMS_DEF = [
 const OFFICIAL_BASTION_TURNS = {
   "T7": {
     label: "Turno 7 (42 – 49 Krisa 5129) — Attuale",
-    gold: 12263, cap: 10, spy: 3,
-    summary: "<b>Turno 7 (42 – 49 Krisa 5129):</b> Attivi <b>6 ordini di Nico</b> (Workshop: Spyglass 2/10; Arcane Study: Ersatz Eye; Archive: Maledizioni/incantesimi invecchiamento permanente; Sacristy: Potion of Greater Healing; Trophy Room: Esposizione Trofeo; Sanctum: Talismano Santuario). Giulia, Matte e Ali in Maintain.",
+    gold: 19763, cap: 0, spy: 0,
+    summary: "<b>Turno 7 (42 – 49 Krisa 5129) — 14 Ordini Attivi (+13 BP):</b> Cassa aggiornata a <b>19.763 gp</b> (Storehouse venduta per +7.500 gp).<br>• <b>Nico (6):</b> Workshop (Spyglass 2/10), Arcane Study (Ersatz Eye), Archive (Invecchiamento permanente), Sacristy (Potion of Greater Healing), Trophy Room (Esposizione Trofeo), Sanctum (Talismano Santuario).<br>• <b>Party & Altri (8):</b> Storehouse (Vendita 7.500 gp), Greenhouse (Potion of Greater Healing), Stable (Vendita 6 Warhorse), Smithy (Bracers of Archery - Indril), Pub (Rendita Ferian), Garden (100 Razioni), Scriptorium (Scroll Mass Healing Word - Mortor), Shipbuilder Guild (Airship - Giulia).",
     orders: {
+      storehouse: "Trade: Vendi Scorte Accumulate (7.500 gp)",
+      greenhouse: "Harvest: Erbe Rare / Veleni / Provviste",
+      stable: "Trade: Addestramento & Commercio Cavalcature",
+      smithy: "Craft: Forgia Arma/Armatura/Oggetto",
+      pub: "Trade: Sala & Scommesse",
+      garden: "Harvest: Pozioni Curative / Antitodi",
+      scriptorium: "Craft: Trascrizione Spell Scroll / Copie",
+      shipbuilder: "Craft / Recruit: Costruzione & Riparazione Airship / Mezzi Terrestri",
       workshop: "Craft: Spyglass (2/10) / Gadget / Strumenti / Oggetto",
       arcane: "Craft: Ersatz Eye (Oggetto Magico)",
       archive: "Research: Maledizioni o incantesimi che fanno invecchiare permanentemente",

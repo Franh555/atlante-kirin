@@ -350,7 +350,7 @@ const BASTION_ROOMS_DEF = [
   { id: "trophy", icon: "🏆", name: "Trophy Room", owner: "Nico • Kaida", opts: ["— Maintain", "Empower: Esposizione Trofeo / Scoperta Oggetto Raro"] },
   { id: "sanctum", icon: "✨", name: "Sanctum (Liv. 17)", owner: "Nico • Hilolf, Oscar, Miretta, Aldrede", opts: ["— Maintain", "Empower: Talismano Santuario (Guarigione / Heal + Slot Cura)"], lv17: true },
   { id: "warroom", icon: "🎖️", name: "War Room (Liv. 17)", owner: "Matte • Kaelen Voss, Lysandra Valemont", opts: ["— Maintain (Nessun ordine attivo)", "Recruit: Luogotenenti & Veterani (fino a 100 soldati/ufficiale)"], lv17: true },
-  { id: "shipbuilder", icon: "⛵", name: "Shipbuilder Guild (Liv. 17)", owner: "Giulia • Bramwell 'Scintilla' + 50 artigiani", opts: ["— Maintain (Nessun ordine attivo)", "Craft / Recruit: Costruzione & Riparazione Airship / Mezzi Terrestri"], lv17: true },
+  { id: "shipbuilder", icon: "⛵", name: "Shipbuilder Guild (Liv. 17)", owner: "Giulia • Bramwell 'Scintilla' + 50 artigiani", opts: ["— Maintain (Nessun ordine attivo)", "Craft / Recruit: Costruzione Airship / Nave Volante (40 giorni)"], lv17: true },
   { id: "demiplane", icon: "🚪", name: "Demiplane (Liv. 17)", owner: "Ali • Porta Runica 12x12m", opts: ["— Maintain (Nessun ordine attivo)", "Empower: Riposo Protetto (+85 PF Temp.) & Caveau Invulnerabile"], lv17: true }
 ];
 
@@ -358,7 +358,7 @@ const OFFICIAL_BASTION_TURNS = {
   "T7": {
     label: "Turno 7 (42 – 49 Krisa 5129) — Attuale",
     gold: 19763, cap: 0, spy: 0,
-    summary: "<b>Turno 7 (42 – 49 Krisa 5129) — 14 Ordini Attivi (+13 BP):</b> Cassa aggiornata a <b>19.763 gp</b> (Storehouse venduta per +7.500 gp).<br>• <b>Nico (6):</b> Workshop (Spyglass 2/10), Arcane Study (Ersatz Eye), Archive (Invecchiamento permanente), Sacristy (Potion of Greater Healing), Trophy Room (Esposizione Trofeo), Sanctum (Talismano Santuario).<br>• <b>Party & Altri (8):</b> Storehouse (Vendita 7.500 gp), Greenhouse (Potion of Greater Healing), Stable (Vendita 6 Warhorse), Smithy (Bracers of Archery - Indril), Pub (Rendita Ferian), Garden (100 Razioni), Scriptorium (Scroll Mass Healing Word - Mortor), Shipbuilder Guild (Airship - Giulia).",
+    summary: "<b>Turno 7 (42 – 49 Krisa 5129) — 14 Ordini Attivi (+13 BP):</b> Cassa aggiornata a <b>19.763 gp</b> (Storehouse venduta per +7.500 gp).<br>• <b>Nico (6):</b> Workshop (Spyglass 2/10), Arcane Study (Ersatz Eye), Archive (Invecchiamento permanente), Sacristy (Potion of Greater Healing), Trophy Room (Esposizione Trofeo), Sanctum (Talismano Santuario).<br>• <b>Party & Altri (8):</b> Storehouse (Vendita 7.500 gp), Greenhouse (Potion of Greater Healing), Stable (Vendita 6 Warhorse), Smithy (Bracers of Archery - Indril), Pub (Rendita Ferian), Garden (100 Razioni), Scriptorium (Scroll Mass Healing Word - Mortor), Shipbuilder Guild (Airship - 40 giorni - Giulia).",
     orders: {
       storehouse: "Trade: Vendi Scorte Accumulate (7.500 gp)",
       greenhouse: "Harvest: Erbe Rare / Veleni / Provviste",
@@ -367,7 +367,7 @@ const OFFICIAL_BASTION_TURNS = {
       pub: "Trade: Sala & Scommesse",
       garden: "Harvest: Pozioni Curative / Antitodi",
       scriptorium: "Craft: Trascrizione Spell Scroll / Copie",
-      shipbuilder: "Craft / Recruit: Costruzione & Riparazione Airship / Mezzi Terrestri",
+      shipbuilder: "Craft / Recruit: Costruzione Airship / Nave Volante (40 giorni)",
       workshop: "Craft: Spyglass (2/10) / Gadget / Strumenti / Oggetto",
       arcane: "Craft: Ersatz Eye (Oggetto Magico)",
       archive: "Research: Maledizioni o incantesimi che fanno invecchiare permanentemente",
